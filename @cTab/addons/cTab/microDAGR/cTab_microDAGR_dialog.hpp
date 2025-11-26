@@ -1,3 +1,5 @@
+#ifndef CTAB_MICRODAGR_DIALOG_HPP
+#define CTAB_MICRODAGR_DIALOG_HPP
 #define GUI_GRID_X	(safezoneX + (safezoneW - safezoneH * 0.8 * 3/4) / 2)
 #define GUI_GRID_Y	(safezoneY + 0.1 * safezoneH)
 #define GUI_GRID_W	(safezoneH * 0.8 * 3/4)
@@ -93,3 +95,5 @@ class cTab_microDAGR_dlg
 		};
 	};
 };
+
+#endif // CTAB_MICRODAGR_DIALOG_HPP

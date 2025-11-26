@@ -1,3 +1,5 @@
+#ifndef CTAB_FBCB2_CONTROLS_HPP
+#define CTAB_FBCB2_CONTROLS_HPP
 // Background definition
 #define GUI_GRID_PX_W 2048 // width in pixels
 #define GUI_GRID_PX_H 2048 // hight in pixels
@@ -296,3 +298,5 @@ class cTab_FBCB2_notification: cTab_RscText_FBCB2 {
 	w = pxToScreen_W(cTab_GUI_FBCB2_SCREEN_CONTENT_W * 0.8);
 	colorBackground[] = COLOR_BLACK;
 };
+
+#endif // CTAB_FBCB2_CONTROLS_HPP

@@ -1,3 +1,5 @@
+#ifndef CTAB_TAD_DISPLAY_HPP
+#define CTAB_TAD_DISPLAY_HPP
 #define GUI_MARGIN_X	(0.05)
 #define GUI_MARGIN_Y	(0.2)
 #define GUI_TAD_W	(0.86)
@@ -92,3 +94,5 @@ class cTab_TAD_dsp
 		class background: cTab_TAD_background {};
 	};
 };
+
+#endif // CTAB_TAD_DISPLAY_HPP

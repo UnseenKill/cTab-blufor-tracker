@@ -4,6 +4,8 @@
 // http://forums.bistudio.com/member.php?64032-Riouken
 // You may re-use any of this work as long as you provide credit back to me.
 
+#ifndef CTAB_ANDROID_DSP_HPP
+#define CTAB_ANDROID_DSP_HPP
 #define GUI_GRID_W	(0.86)
 #define GUI_GRID_H	(GUI_GRID_W * 4/3)
 #define GUI_GRID_X	(safezoneX - GUI_GRID_W * 0.17)
@@ -64,3 +66,5 @@ class cTab_Android_dsp {
 		class background: cTab_android_background {};
 	};
 };
+
+#endif // CTAB_ANDROID_DSP_HPP

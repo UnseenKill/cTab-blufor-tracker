@@ -1,3 +1,5 @@
+#ifndef CTAB_MICRODAGR_CONTROLS_HPP
+#define CTAB_MICRODAGR_CONTROLS_HPP
 // Background definition
 #define GUI_GRID_PX_W 2048 // width in pixels
 #define GUI_GRID_PX_H 2048 // hight in pixels
@@ -329,3 +331,5 @@ class cTab_microDAGR_brightness: cTab_RscText_microDAGR
 	h = pxToScreen_H(cTab_GUI_microDAGR_MAP_H);
 	colorBackground[] = COLOR_TRANSPARENT;
 };
+
+#endif // CTAB_MICRODAGR_CONTROLS_HPP

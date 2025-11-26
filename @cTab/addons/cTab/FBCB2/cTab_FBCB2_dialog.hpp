@@ -1,3 +1,5 @@
+#ifndef CTAB_FBCB2_DIALOG_HPP
+#define CTAB_FBCB2_DIALOG_HPP
 #define GUI_GRID_W	(safezoneW)
 #define GUI_GRID_H	(GUI_GRID_W * 4/3)
 #define GUI_GRID_X	(safezoneX + (safezoneW - GUI_GRID_W) / 2)
@@ -118,3 +120,5 @@ class cTab_FBCB2_dlg {
 		class loadingtxt: cTab_FBCB2_loadingtxt {};
 	};
 };
+
+#endif // CTAB_FBCB2_DIALOG_HPP

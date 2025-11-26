@@ -1,3 +1,5 @@
+#ifndef CTAB_TABLET_CONTROLS_HPP
+#define CTAB_TABLET_CONTROLS_HPP
 // Background definition
 #define GUI_GRID_PX_W 2048 // width in pixels
 #define GUI_GRID_PX_H 2048 // hight in pixels
@@ -437,3 +439,5 @@ class cTab_Tablet_notification: cTab_RscText_Tablet {
     w = pxToScreen_W(cTab_GUI_tablet_SCREEN_CONTENT_W * 0.5);
     colorBackground[] = COLOR_BLACK;
 };
+
+#endif // CTAB_TABLET_CONTROLS_HPP

@@ -1,3 +1,5 @@
+#ifndef CTAB_MICRODAGR_DISPLAY_HPP
+#define CTAB_MICRODAGR_DISPLAY_HPP
 #define GUI_MARGIN_X	(-0.05)
 #define GUI_MARGIN_Y	(0.2)
 #define GUI_microDAGR_W	(0.86)
@@ -61,3 +63,5 @@ class cTab_microDAGR_dsp
 		class background: cTab_microDAGR_background {};
 	};
 };
+
+#endif // CTAB_MICRODAGR_DISPLAY_HPP

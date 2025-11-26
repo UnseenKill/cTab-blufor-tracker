@@ -1,3 +1,5 @@
+#ifndef CTAB_ANDROID_CONTROLS_HPP
+#define CTAB_ANDROID_CONTROLS_HPP
 // Background definition
 #define GUI_GRID_PX_W 2048 // width in pixels
 #define GUI_GRID_PX_H 2048 // hight in pixels
@@ -361,3 +363,4 @@ class cTab_android_notification: cTab_RscText_Android {
 	w = pxToScreen_W(cTab_GUI_android_SCREEN_CONTENT_W * 0.8);
 	colorBackground[] = COLOR_BLACK;
 };
+#endif // CTAB_ANDROID_CONTROLS_HPP

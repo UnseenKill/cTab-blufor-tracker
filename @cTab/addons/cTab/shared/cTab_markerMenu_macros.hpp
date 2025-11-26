@@ -3,6 +3,8 @@ Required defines:
 MENU_sizeEx - Menu text size (height)
 */
 
+#ifndef CTAB_MARKERMENU_MACROS_HPP
+#define CTAB_MARKERMENU_MACROS_HPP
 // place the menu outside of the visible area
 #define MENU_X safeZoneXAbs + safeZoneWAbs
 #define MENU_Y safeZoneY + safeZoneH
@@ -13,3 +15,5 @@ MENU_sizeEx - Menu text size (height)
 #define MENU_elementH MENU_sizeEx / 0.8
 #define MENU_elementY(item) MENU_elementH * (item - 1)
 #define MENU_H(noOfElements) (noOfElements + 0.5) * MENU_elementH
+
+#endif // CTAB_MARKERMENU_MACROS_HPP

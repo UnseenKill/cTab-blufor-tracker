@@ -1,3 +1,5 @@
+#ifndef CTAB_TAD_CONTROLS_HPP
+#define CTAB_TAD_CONTROLS_HPP
 // Background definition
 #define GUI_GRID_PX_W 2048 // width in pixels
 #define GUI_GRID_PX_H 2048 // hight in pixels
@@ -871,3 +873,5 @@ class cTab_TAD_notification: cTab_RscText_TAD {
 	colorText[] = COLOR_NAVYBLUE;
 	colorBackground[] = COLOR_WHITE;
 };
+
+#endif // CTAB_TAD_CONTROLS_HPP

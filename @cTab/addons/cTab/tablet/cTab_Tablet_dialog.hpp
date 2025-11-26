@@ -5,6 +5,8 @@
 // You may re-use any of this work as long as you provide credit back to me.
 
 
+#ifndef CTAB_TABLET_DIALOG_HPP
+#define CTAB_TABLET_DIALOG_HPP
 //--- cTab
 #define GUI_GRID_H	(safezoneH * 1.2)
 #define GUI_GRID_W	(GUI_GRID_H * 3/4)
@@ -460,3 +462,5 @@ class cTab_Tablet_dlg {
 		};
 	};
 };
+
+#endif // CTAB_TABLET_DIALOG_HPP
