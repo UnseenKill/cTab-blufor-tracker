@@ -11,7 +11,7 @@
 
 class cTab_Mail_ico_disp {
 	idd = 13672;
-	name=__cTabMailico;
+	name = QUOTE(__cTabMailico);
 	onLoad = "uiNamespace setVariable ['cTab_Mail_ico_disp', _this select 0]";
 	fadein = 0;
 	fadeout = 0;
@@ -25,7 +25,7 @@ class cTab_Mail_ico_disp {
 			style = ST_PICTURE;
 			colorBackground[] = { };
 			colorText[] = { };
-			font = puristaLight;
+			font = QUOTE(puristaLight);
 			sizeEx = 0.053;
 			x = GUI_GRID_X;
 			y = GUI_GRID_Y;

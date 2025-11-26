@@ -147,7 +147,7 @@ class cTab_RscText_Tablet: cTab_RscText
 	style = ST_CENTER;
 	w = pxToScreen_W(cTab_GUI_tablet_OSD_ELEMENT_STD_W);
 	h = pxToScreen_H(cTab_GUI_tablet_OSD_ELEMENT_STD_H);
-	font = GUI_FONT_MONO;
+	font = QUOTE(GUI_FONT_MONO);
 	colorText[] = COLOR_WHITE;
 	sizeEx = pxToScreen_H(cTab_GUI_tablet_OSD_TEXT_STD_SIZE);
 	colorBackground[] = COLOR_TRANSPARENT;
@@ -163,7 +163,7 @@ class cTab_RscEdit_Tablet: cTab_RscEdit
 };
 class cTab_RscButton_Tablet: cTab_RscButton
 {
-	font = GUI_FONT_MONO;
+	font = QUOTE(GUI_FONT_MONO);
 	sizeEx = pxToScreen_H(cTab_GUI_tablet_OSD_TEXT_STD_SIZE);
 };
 class cTab_Tablet_background: cTab_RscPicture

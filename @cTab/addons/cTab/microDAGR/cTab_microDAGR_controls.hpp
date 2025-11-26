@@ -91,7 +91,7 @@ class cTab_RscText_microDAGR: cTab_RscText
 	style = ST_CENTER;
 	w = pxToScreen_W(cTab_GUI_microDAGR_OSD_ELEMENT_STD_W);
 	h = pxToScreen_H(cTab_GUI_microDAGR_OSD_ELEMENT_STD_H);
-	font = GUI_FONT_MONO;
+	font = QUOTE(GUI_FONT_MONO);
 	colorText[] = COLOR_WHITE;
 	sizeEx = pxToScreen_H(cTab_GUI_microDAGR_OSD_TEXT_STD_SIZE);
 	colorBackground[] = COLOR_TRANSPARENT;

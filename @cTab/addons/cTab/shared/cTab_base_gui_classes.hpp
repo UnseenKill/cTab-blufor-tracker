@@ -755,7 +755,7 @@ class cTab_HTML
 	/*
 	class P // Paragraph style
 	{
-		font = GUI_FONT_NORMAL; // Font from CfgFontFamilies
+		font = QUOTE(GUI_FONT_NORMAL); // Font from CfgFontFamilies
 		fontBold = GUI_FONT_BOLD; // Vold font from CfgFontFamilies
 		sizeEx = GUI_GRID_CENTER_H; // Text size
 		align = "left"; // Text align (can be "left", "center" or "right")
