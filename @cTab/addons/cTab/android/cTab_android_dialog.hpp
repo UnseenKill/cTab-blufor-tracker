@@ -20,7 +20,7 @@
 
 class cTab_Android_dlg {
 	idd = 177382;
-	movingEnable = true;
+	movingEnable = 1;
 	onLoad = "_this call cTab_fnc_onIfOpen;";
 	onUnload = "[] call cTab_fnc_onIfclose;";
 	onKeyDown = "_this call cTab_fnc_onIfKeyDown;";
@@ -170,7 +170,7 @@ class cTab_Android_dlg {
 				class msgTxt: cTab_RscEdit
 				{
 					idc = IDC_CTAB_MSG_CONTENT;
-					htmlControl = true;
+					htmlControl = 1;
 					style = ST_MULTI;
 					lineSpacing = 0.2;
 					text = "No Message Selected"; //--- ToDo: Localize;
@@ -250,7 +250,7 @@ class cTab_Android_dlg {
 				class edittxtbox: cTab_RscEdit
 				{
 					idc = IDC_CTAB_MSG_COMPOSE;
-					htmlControl = true;
+					htmlControl = 1;
 					style = ST_MULTI;
 					lineSpacing = 0.2;
 					text = ""; //--- ToDo: Localize;

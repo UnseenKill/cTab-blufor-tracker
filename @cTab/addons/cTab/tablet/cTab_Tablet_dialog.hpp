@@ -24,7 +24,7 @@
 
 class cTab_Tablet_dlg {
 	idd = 1775154;
-	movingEnable = true;
+	movingEnable = 1;
 	onLoad = "_this call cTab_fnc_onIfOpen;";
 	onUnload = "[] call cTab_fnc_onIfclose;";
 	onKeyDown = "_this call cTab_fnc_onIfKeyDown;";
@@ -284,7 +284,7 @@ class cTab_Tablet_dlg {
 				class msgTxt: cTab_RscEdit_Tablet
 				{
 					idc = IDC_CTAB_MSG_CONTENT;
-					htmlControl = true;
+					htmlControl = 1;
 					style = ST_MULTI;
 					lineSpacing = 0.2;
 					text = "No Message Selected"; //--- ToDo: Localize;
@@ -336,7 +336,7 @@ class cTab_Tablet_dlg {
 				class edittxtbox: cTab_RscEdit_Tablet
 				{
 					idc = IDC_CTAB_MSG_COMPOSE;
-					htmlControl = true;
+					htmlControl = 1;
 					style = ST_MULTI;
 					lineSpacing = 0.2;
 					text = ""; //--- ToDo: Localize;
