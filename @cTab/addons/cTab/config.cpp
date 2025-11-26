@@ -78,6 +78,7 @@ class Extended_PostInit_EventHandlers
 	};
 };
 
+#include "\cTab\shared\cTab_shared.hpp"
 #include "\cTab\shared\cTab_gui_macros.hpp"
 #include "\cTab\shared\cTab_base_gui_classes.hpp"
 
