@@ -63,10 +63,10 @@ class cTab_Android_dlg {
 		class menuContainer: cTab_RscControlsGroup
 		{
 			idc = IDC_CTAB_GROUP_MENU;
-			x = pxToScreen_X(cTab_GUI_android_OSD_MENU_X);
-			y = pxToScreen_Y(cTab_GUI_android_OSD_MENU_Y);
-			w = pxToScreen_W(cTab_GUI_android_OSD_MENU_W);
-			h = pxToScreen_H(cTab_GUI_android_OSD_MENU_H);
+			x = QUOTE(pxToScreen_X(cTab_GUI_android_OSD_MENU_X));
+			y = QUOTE(pxToScreen_Y(cTab_GUI_android_OSD_MENU_Y));
+			w = QUOTE(pxToScreen_W(cTab_GUI_android_OSD_MENU_W));
+			h = QUOTE(pxToScreen_H(cTab_GUI_android_OSD_MENU_H));
 			class VScrollbar {};
 			class HScrollbar {};
 			class Scrollbar {};
@@ -77,18 +77,18 @@ class cTab_Android_dlg {
 					idc = -1;
 					x = 0;
 					y = 0;
-					w = pxToScreen_W(cTab_GUI_android_OSD_MENU_W);
-					h = pxToScreen_H(cTab_GUI_android_OSD_MENU_H);
+					w = QUOTE(pxToScreen_W(cTab_GUI_android_OSD_MENU_W));
+					h = QUOTE(pxToScreen_H(cTab_GUI_android_OSD_MENU_H));
 				};
 				class btnTextonoff: cTab_RscButton
 				{
 					idc = -1;
 					text = "Text On/Off"; //--- ToDo: Localize;
-					sizeEx = pxToScreen_H(cTab_GUI_android_OSD_TEXT_STD_SIZE);
-					x = pxToMenu_X(cTab_GUI_android_OSD_MENU_ELEMENT_X);
-					y = pxToMenu_Y(cTab_GUI_android_OSD_MENU_ELEMENT_Y(1));
-					w = pxToScreen_W(cTab_GUI_android_OSD_MENU_ELEMENT_W);
-					h = pxToScreen_H(cTab_GUI_android_OSD_MENU_ELEMENT_H);
+					sizeEx = QUOTE(pxToScreen_H(cTab_GUI_android_OSD_TEXT_STD_SIZE));
+					x = QUOTE(pxToMenu_X(cTab_GUI_android_OSD_MENU_ELEMENT_X));
+					y = QUOTE(pxToMenu_Y(cTab_GUI_android_OSD_MENU_ELEMENT_Y(1)));
+					w = QUOTE(pxToScreen_W(cTab_GUI_android_OSD_MENU_ELEMENT_W));
+					h = QUOTE(pxToScreen_H(cTab_GUI_android_OSD_MENU_ELEMENT_H));
 					tooltip = "Toggle Text on/off"; //--- ToDo: Localize;
 					action = "['cTab_Android_dlg'] call cTab_fnc_iconText_toggle;";
 				};
@@ -96,7 +96,7 @@ class cTab_Android_dlg {
 				{
 					idc = -1;
 					text = "Icon Size +"; //--- ToDo: Localize;
-					y = pxToMenu_Y(cTab_GUI_android_OSD_MENU_ELEMENT_Y(2));
+					y = QUOTE(pxToMenu_Y(cTab_GUI_android_OSD_MENU_ELEMENT_Y(2)));
 					tooltip = "Increase Icon/Text Size"; //--- ToDo: Localize;
 					action = "call cTab_fnc_txt_size_inc;";
 				};
@@ -104,14 +104,14 @@ class cTab_Android_dlg {
 				{
 					idc = -1;
 					text = "Icon Size -"; //--- ToDo: Localize;
-					y = pxToMenu_Y(cTab_GUI_android_OSD_MENU_ELEMENT_Y(3));
+					y = QUOTE(pxToMenu_Y(cTab_GUI_android_OSD_MENU_ELEMENT_Y(3)));
 					tooltip = "Decrease Icon/Text Size"; //--- ToDo: Localize;
 					action = "call cTab_fnc_txt_size_dec;";
 				};
 				class btnF5: btnTextonoff
 				{
 					idc = -1;
-					y = pxToMenu_Y(cTab_GUI_android_OSD_MENU_ELEMENT_Y(7));
+					y = QUOTE(pxToMenu_Y(cTab_GUI_android_OSD_MENU_ELEMENT_Y(7)));
 					text = "Map Tools";
 					tooltip = "Toggle Map Tools (F5)";
 					action = "['cTab_Android_dlg'] call cTab_fnc_toggleMapTools;";
@@ -119,7 +119,7 @@ class cTab_Android_dlg {
 				class btnF6: btnTextonoff
 				{
 					idc = -1;
-					y = pxToMenu_Y(cTab_GUI_android_OSD_MENU_ELEMENT_Y(5));
+					y = QUOTE(pxToMenu_Y(cTab_GUI_android_OSD_MENU_ELEMENT_Y(5)));
 					text = "Map Textures";
 					tooltip = "Toggle Map Textures (F6)";
 					action = "['cTab_Android_dlg'] call cTab_fnc_mapType_toggle;";
@@ -127,7 +127,7 @@ class cTab_Android_dlg {
 				class btnF7: btnTextonoff
 				{
 					idc = -1;
-					y = pxToMenu_Y(cTab_GUI_android_OSD_MENU_ELEMENT_Y(6));
+					y = QUOTE(pxToMenu_Y(cTab_GUI_android_OSD_MENU_ELEMENT_Y(6)));
 					text = "Center Map";
 					action = "['cTab_Android_dlg'] call cTab_fnc_centerMapOnPlayerPosition;";
 					tooltip = "Center Map On Current Position (F7)";
@@ -138,10 +138,10 @@ class cTab_Android_dlg {
 		class MESSAGE: cTab_RscControlsGroup
 		{
 			idc = IDC_CTAB_GROUP_MESSAGE;
-			x = pxToScreen_X(cTab_GUI_android_SCREEN_CONTENT_X);
-			y = pxToScreen_Y(cTab_GUI_android_SCREEN_CONTENT_Y);
-			w = pxToScreen_W(cTab_GUI_android_SCREEN_CONTENT_W);
-			h = pxToScreen_H(cTab_GUI_android_SCREEN_CONTENT_H);
+			x = QUOTE(pxToScreen_X(cTab_GUI_android_SCREEN_CONTENT_X));
+			y = QUOTE(pxToScreen_Y(cTab_GUI_android_SCREEN_CONTENT_Y));
+			w = QUOTE(pxToScreen_W(cTab_GUI_android_SCREEN_CONTENT_W));
+			h = QUOTE(pxToScreen_H(cTab_GUI_android_SCREEN_CONTENT_H));
 			class VScrollbar {};
 			class HScrollbar {};
 			class Scrollbar {};
@@ -151,21 +151,21 @@ class cTab_Android_dlg {
 				{
 					idc = IDC_CTAB_MSG_LIST;
 					style = LB_MULTI;
-					sizeEx = pxToScreen_H(cTab_GUI_android_OSD_TEXT_STD_SIZE * 0.8);
-					x = pxToGroup_X(cTab_GUI_android_MESSAGE_MESSAGELIST_X);
-					y = pxToGroup_Y(cTab_GUI_android_MESSAGE_MESSAGELIST_Y);
-					w = pxToScreen_W(cTab_GUI_android_MESSAGE_MESSAGELIST_W);
-					h = pxToScreen_H(cTab_GUI_android_MESSAGE_MESSAGELIST_H);
+					sizeEx = QUOTE(pxToScreen_H(cTab_GUI_android_OSD_TEXT_STD_SIZE * 0.8));
+					x = QUOTE(pxToGroup_X(cTab_GUI_android_MESSAGE_MESSAGELIST_X));
+					y = QUOTE(pxToGroup_Y(cTab_GUI_android_MESSAGE_MESSAGELIST_Y));
+					w = QUOTE(pxToScreen_W(cTab_GUI_android_MESSAGE_MESSAGELIST_W));
+					h = QUOTE(pxToScreen_H(cTab_GUI_android_MESSAGE_MESSAGELIST_H));
 					onLBSelChanged = "_this call cTab_msg_get_mailTxt;";
 				};
 				class msgframe: cTab_RscFrame
 				{
 					idc = -1;
 					text = "Read Message"; //--- ToDo: Localize;
-					x = pxToGroup_X(cTab_GUI_android_MESSAGE_MESSAGETEXT_FRAME_X);
-					y = pxToGroup_Y(cTab_GUI_android_MESSAGE_MESSAGETEXT_FRAME_Y);
-					w = pxToScreen_W(cTab_GUI_android_MESSAGE_MESSAGETEXT_FRAME_W);
-					h = pxToScreen_H(cTab_GUI_android_MESSAGE_MESSAGETEXT_FRAME_H);
+					x = QUOTE(pxToGroup_X(cTab_GUI_android_MESSAGE_MESSAGETEXT_FRAME_X));
+					y = QUOTE(pxToGroup_Y(cTab_GUI_android_MESSAGE_MESSAGETEXT_FRAME_Y));
+					w = QUOTE(pxToScreen_W(cTab_GUI_android_MESSAGE_MESSAGETEXT_FRAME_W));
+					h = QUOTE(pxToScreen_H(cTab_GUI_android_MESSAGE_MESSAGETEXT_FRAME_H));
 				};
 				class msgTxt: cTab_RscEdit
 				{
@@ -174,11 +174,11 @@ class cTab_Android_dlg {
 					style = ST_MULTI;
 					lineSpacing = 0.2;
 					text = "No Message Selected"; //--- ToDo: Localize;
-					sizeEx = pxToScreen_H(cTab_GUI_android_OSD_TEXT_STD_SIZE);
-					x = pxToGroup_X(cTab_GUI_android_MESSAGE_MESSAGETEXT_X);
-					y = pxToGroup_Y(cTab_GUI_android_MESSAGE_MESSAGETEXT_Y);
-					w = pxToScreen_W(cTab_GUI_android_MESSAGE_MESSAGETEXT_W);
-					h = pxToScreen_H(cTab_GUI_android_MESSAGE_MESSAGETEXT_H);
+					sizeEx = QUOTE(pxToScreen_H(cTab_GUI_android_OSD_TEXT_STD_SIZE));
+					x = QUOTE(pxToGroup_X(cTab_GUI_android_MESSAGE_MESSAGETEXT_X));
+					y = QUOTE(pxToGroup_Y(cTab_GUI_android_MESSAGE_MESSAGETEXT_Y));
+					w = QUOTE(pxToScreen_W(cTab_GUI_android_MESSAGE_MESSAGETEXT_W));
+					h = QUOTE(pxToScreen_H(cTab_GUI_android_MESSAGE_MESSAGETEXT_H));
 					canModify = 0;
 				};
 				class deletebtn: cTab_RscButton
@@ -186,10 +186,10 @@ class cTab_Android_dlg {
 					idc = IDC_CTAB_MSG_BTNDELETE;
 					text = "Delete"; //--- ToDo: Localize;
 					tooltip = "Delete Selected Message(s)";
-					x = pxToGroup_X(cTab_GUI_android_MESSAGE_BUTTON_DELETE_X);
-					y = pxToGroup_Y(cTab_GUI_android_MESSAGE_BUTTON_DELETE_Y);
-					w = pxToScreen_W(cTab_GUI_android_MESSAGE_BUTTON_W);
-					h = pxToScreen_H(cTab_GUI_android_MESSAGE_BUTTON_H);
+					x = QUOTE(pxToGroup_X(cTab_GUI_android_MESSAGE_BUTTON_DELETE_X));
+					y = QUOTE(pxToGroup_Y(cTab_GUI_android_MESSAGE_BUTTON_DELETE_Y));
+					w = QUOTE(pxToScreen_W(cTab_GUI_android_MESSAGE_BUTTON_W));
+					h = QUOTE(pxToScreen_H(cTab_GUI_android_MESSAGE_BUTTON_H));
 					action = "['cTab_Android_dlg'] call cTab_fnc_onMsgBtnDelete;";
 				};
 				class toCompose: cTab_RscButton
@@ -197,10 +197,10 @@ class cTab_Android_dlg {
 					idc = -1;
 					text = "Compose >>"; //--- ToDo: Localize;
 					tooltip = "Compose Messages";
-					x = pxToGroup_X(cTab_GUI_android_MESSAGE_BUTTON_MODE_X);
-					y = pxToGroup_Y(cTab_GUI_android_MESSAGE_BUTTON_MODE_Y);
-					w = pxToScreen_W(cTab_GUI_android_MESSAGE_BUTTON_W);
-					h = pxToScreen_H(cTab_GUI_android_MESSAGE_BUTTON_H);
+					x = QUOTE(pxToGroup_X(cTab_GUI_android_MESSAGE_BUTTON_MODE_X));
+					y = QUOTE(pxToGroup_Y(cTab_GUI_android_MESSAGE_BUTTON_MODE_Y));
+					w = QUOTE(pxToScreen_W(cTab_GUI_android_MESSAGE_BUTTON_W));
+					h = QUOTE(pxToScreen_H(cTab_GUI_android_MESSAGE_BUTTON_H));
 					action = "['cTab_Android_dlg',[['mode','COMPOSE']]] call cTab_fnc_setSettings;";
 				};
 			};
@@ -209,10 +209,10 @@ class cTab_Android_dlg {
 		class COMPOSE: cTab_RscControlsGroup
 		{
 			idc = IDC_CTAB_GROUP_COMPOSE;
-			x = pxToScreen_X(cTab_GUI_android_SCREEN_CONTENT_X);
-			y = pxToScreen_Y(cTab_GUI_android_SCREEN_CONTENT_Y);
-			w = pxToScreen_W(cTab_GUI_android_SCREEN_CONTENT_W);
-			h = pxToScreen_H(cTab_GUI_android_SCREEN_CONTENT_H);
+			x = QUOTE(pxToScreen_X(cTab_GUI_android_SCREEN_CONTENT_X));
+			y = QUOTE(pxToScreen_Y(cTab_GUI_android_SCREEN_CONTENT_Y));
+			w = QUOTE(pxToScreen_W(cTab_GUI_android_SCREEN_CONTENT_W));
+			h = QUOTE(pxToScreen_H(cTab_GUI_android_SCREEN_CONTENT_H));
 			class VScrollbar {};
 			class HScrollbar {};
 			class Scrollbar {};
@@ -222,29 +222,29 @@ class cTab_Android_dlg {
 				{
 					idc = -1;
 					text = "Compose Message"; //--- ToDo: Localize;
-					x = pxToGroup_X(cTab_GUI_android_MESSAGE_COMPOSE_FRAME_X);
-					y = pxToGroup_Y(cTab_GUI_android_MESSAGE_COMPOSE_FRAME_Y);
-					w = pxToScreen_W(cTab_GUI_android_MESSAGE_COMPOSE_FRAME_W);
-					h = pxToScreen_H(cTab_GUI_android_MESSAGE_COMPOSE_FRAME_H);
+					x = QUOTE(pxToGroup_X(cTab_GUI_android_MESSAGE_COMPOSE_FRAME_X));
+					y = QUOTE(pxToGroup_Y(cTab_GUI_android_MESSAGE_COMPOSE_FRAME_Y));
+					w = QUOTE(pxToScreen_W(cTab_GUI_android_MESSAGE_COMPOSE_FRAME_W));
+					h = QUOTE(pxToScreen_H(cTab_GUI_android_MESSAGE_COMPOSE_FRAME_H));
 				};
 				class playerlistbox: cTab_RscListBox
 				{
 					idc = IDC_CTAB_MSG_RECIPIENTS;
 					style = LB_MULTI;
-					sizeEx = pxToScreen_H(cTab_GUI_android_OSD_TEXT_STD_SIZE * 0.8);
-					x = pxToGroup_X(cTab_GUI_android_MESSAGE_PLAYERLIST_X);
-					y = pxToGroup_Y(cTab_GUI_android_MESSAGE_PLAYERLIST_Y);
-					w = pxToScreen_W(cTab_GUI_android_MESSAGE_PLAYERLIST_W);
-					h = pxToScreen_H(cTab_GUI_android_MESSAGE_PLAYERLIST_H);
+					sizeEx = QUOTE(pxToScreen_H(cTab_GUI_android_OSD_TEXT_STD_SIZE * 0.8));
+					x = QUOTE(pxToGroup_X(cTab_GUI_android_MESSAGE_PLAYERLIST_X));
+					y = QUOTE(pxToGroup_Y(cTab_GUI_android_MESSAGE_PLAYERLIST_Y));
+					w = QUOTE(pxToScreen_W(cTab_GUI_android_MESSAGE_PLAYERLIST_W));
+					h = QUOTE(pxToScreen_H(cTab_GUI_android_MESSAGE_PLAYERLIST_H));
 				};
 				class sendbtn: cTab_RscButton
 				{
 					idc = IDC_CTAB_MSG_BTNSEND;
 					text = "Send"; //--- ToDo: Localize;
-					x = pxToGroup_X(cTab_GUI_android_MESSAGE_BUTTON_SEND_X);
-					y = pxToGroup_Y(cTab_GUI_android_MESSAGE_BUTTON_SEND_Y);
-					w = pxToScreen_W(cTab_GUI_android_MESSAGE_BUTTON_W);
-					h = pxToScreen_H(cTab_GUI_android_MESSAGE_BUTTON_H);
+					x = QUOTE(pxToGroup_X(cTab_GUI_android_MESSAGE_BUTTON_SEND_X));
+					y = QUOTE(pxToGroup_Y(cTab_GUI_android_MESSAGE_BUTTON_SEND_Y));
+					w = QUOTE(pxToScreen_W(cTab_GUI_android_MESSAGE_BUTTON_W));
+					h = QUOTE(pxToScreen_H(cTab_GUI_android_MESSAGE_BUTTON_H));
 					action = "call cTab_msg_Send;";
 				};
 				class edittxtbox: cTab_RscEdit
@@ -254,21 +254,21 @@ class cTab_Android_dlg {
 					style = ST_MULTI;
 					lineSpacing = 0.2;
 					text = ""; //--- ToDo: Localize;
-					sizeEx = pxToScreen_H(cTab_GUI_android_OSD_TEXT_STD_SIZE);
-					x = pxToGroup_X(cTab_GUI_android_MESSAGE_COMPOSE_TEXT_X);
-					y = pxToGroup_Y(cTab_GUI_android_MESSAGE_COMPOSE_TEXT_Y);
-					w = pxToScreen_W(cTab_GUI_android_MESSAGE_COMPOSE_TEXT_W);
-					h = pxToScreen_H(cTab_GUI_android_MESSAGE_COMPOSE_TEXT_H);
+					sizeEx = QUOTE(pxToScreen_H(cTab_GUI_android_OSD_TEXT_STD_SIZE));
+					x = QUOTE(pxToGroup_X(cTab_GUI_android_MESSAGE_COMPOSE_TEXT_X));
+					y = QUOTE(pxToGroup_Y(cTab_GUI_android_MESSAGE_COMPOSE_TEXT_Y));
+					w = QUOTE(pxToScreen_W(cTab_GUI_android_MESSAGE_COMPOSE_TEXT_W));
+					h = QUOTE(pxToScreen_H(cTab_GUI_android_MESSAGE_COMPOSE_TEXT_H));
 				};
 				class toRead: cTab_RscButton
 				{
 					idc = -1;
 					text = "Read >>"; //--- ToDo: Localize;
 					tooltip = "Read Messages";
-					x = pxToGroup_X(cTab_GUI_android_MESSAGE_BUTTON_MODE_X);
-					y = pxToGroup_Y(cTab_GUI_android_MESSAGE_BUTTON_MODE_Y);
-					w = pxToScreen_W(cTab_GUI_android_MESSAGE_BUTTON_W);
-					h = pxToScreen_H(cTab_GUI_android_MESSAGE_BUTTON_H);
+					x = QUOTE(pxToGroup_X(cTab_GUI_android_MESSAGE_BUTTON_MODE_X));
+					y = QUOTE(pxToGroup_Y(cTab_GUI_android_MESSAGE_BUTTON_MODE_Y));
+					w = QUOTE(pxToScreen_W(cTab_GUI_android_MESSAGE_BUTTON_W));
+					h = QUOTE(pxToScreen_H(cTab_GUI_android_MESSAGE_BUTTON_H));
 					action = "['cTab_Android_dlg',[['mode','MESSAGE']]] call cTab_fnc_setSettings;";
 				};
 			};

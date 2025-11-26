@@ -26,10 +26,10 @@ class cTab_FBCB2_dlg {
 		{
 			idc = IDC_CTAB_SCREEN;
 			text = "#(argb,8,8,3)color(1,1,1,1)";
-			x = pxToScreen_X(cTab_GUI_FBCB2_SCREEN_CONTENT_X);
-			y = pxToScreen_Y(cTab_GUI_FBCB2_SCREEN_CONTENT_Y);
-			w = pxToScreen_W(cTab_GUI_FBCB2_SCREEN_CONTENT_W);
-			h = pxToScreen_H(cTab_GUI_FBCB2_SCREEN_CONTENT_H);
+			x = QUOTE(pxToScreen_X(cTab_GUI_FBCB2_SCREEN_CONTENT_X));
+			y = QUOTE(pxToScreen_Y(cTab_GUI_FBCB2_SCREEN_CONTENT_Y));
+			w = QUOTE(pxToScreen_W(cTab_GUI_FBCB2_SCREEN_CONTENT_W));
+			h = QUOTE(pxToScreen_H(cTab_GUI_FBCB2_SCREEN_CONTENT_H));
 			onDraw = "nop = _this call cTabOnDrawbftVeh;";
 			onMouseButtonDblClick = "_ok = [3300,_this] execVM '\cTab\shared\cTab_markerMenu_load.sqf';";
 			onMouseMoving = "cTabCursorOnMap = _this select 3;cTabMapCursorPos = _this select 0 ctrlMapScreenToWorld [_this select 1,_this select 2];";

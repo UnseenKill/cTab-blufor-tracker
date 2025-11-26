@@ -757,7 +757,7 @@ class cTab_HTML
 	{
 		font = QUOTE(GUI_FONT_NORMAL); // Font from CfgFontFamilies
 		fontBold = GUI_FONT_BOLD; // Vold font from CfgFontFamilies
-		sizeEx = GUI_GRID_CENTER_H; // Text size
+		sizeEx = QUOTE(GUI_GRID_CENTER_H); // Text size
 		align = "left"; // Text align (can be "left", "center" or "right")
 	};
 	class H1:P{}; // Header 1 style (uses same attributes as P)
