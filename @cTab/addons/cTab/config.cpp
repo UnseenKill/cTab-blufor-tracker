@@ -10,7 +10,7 @@
 #define MINOR 2
 #define PATCHLVL 2
 #define BUILD 5
-#define VERSION MAJOR.MINOR.PATCHLVL.BUILD
+#define VERSION MAJOR.MINOR
 #define VERSION_AR MAJOR,MINOR,PATCHLVL,BUILD
 #define REQUIRED_VERSION 1.32
 #include "\x\cba\addons\main\script_macros_common.hpp"
@@ -40,7 +40,7 @@ class CfgSettings
 		{
 			class PREFIX 
 			{
-				main_addon = PREFIX;
+				main_addon = QUOTE(PREFIX);
 				class Dependencies 
 				{
 					CBA[] = {"cba_main", { 1,0,0 },"true"};
