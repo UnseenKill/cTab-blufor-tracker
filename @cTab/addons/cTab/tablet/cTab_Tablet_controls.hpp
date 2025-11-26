@@ -410,17 +410,17 @@ class cTab_Tablet_RscMapControl: cTab_RscMapControl
 	alphaFadeEndScale = 10;
 
 	// Rendering density coefficients
-	ptsPerSquareSea = 8 / (0.86 / GUI_GRID_H);		// seas
-	ptsPerSquareTxt = 8 / (0.86 / GUI_GRID_H);		// textures
-	ptsPerSquareCLn = 8 / (0.86 / GUI_GRID_H);		// count-lines
-	ptsPerSquareExp = 8 / (0.86 / GUI_GRID_H);		// exposure
-	ptsPerSquareCost = 8 / (0.86 / GUI_GRID_H);		// cost
+	ptsPerSquareSea = QUOTE(8 / (0.86 / GUI_GRID_H));		// seas
+	ptsPerSquareTxt = QUOTE(8 / (0.86 / GUI_GRID_H));		// textures
+	ptsPerSquareCLn = QUOTE(8 / (0.86 / GUI_GRID_H));		// count-lines
+	ptsPerSquareExp = QUOTE(8 / (0.86 / GUI_GRID_H));		// exposure
+	ptsPerSquareCost = QUOTE(8 / (0.86 / GUI_GRID_H));		// cost
 
 	// Rendering thresholds
-	ptsPerSquareFor = 3 / (0.86 / GUI_GRID_H);		// forests
-	ptsPerSquareForEdge = 100 / (0.86 / GUI_GRID_H);	// forest edges
-	ptsPerSquareRoad = 1.5 / (0.86 / GUI_GRID_H);		// roads
-	ptsPerSquareObj = 4 / (0.86 / GUI_GRID_H);		// other objects
+	ptsPerSquareFor = QUOTE(3 / (0.86 / GUI_GRID_H));		// forests
+	ptsPerSquareForEdge = QUOTE(100 / (0.86 / GUI_GRID_H));	// forest edges
+	ptsPerSquareRoad = QUOTE(1.5 / (0.86 / GUI_GRID_H));		// roads
+	ptsPerSquareObj = QUOTE(4 / (0.86 / GUI_GRID_H));		// other objects
 };
 class cTab_Tablet_notification: cTab_RscText_Tablet {
     idc = IDC_CTAB_NOTIFICATION;
