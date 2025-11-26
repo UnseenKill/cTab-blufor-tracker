@@ -46,14 +46,14 @@ switch (_type) do {
 				call {
 					_cargoIndex = _vehicle getCargoIndex _unit; // 0-based seat number in cargo, -1 if not in cargo
 					if (_cargoIndex == -1) exitWith {_return = true;}; // if not in cargo, _unit must be gunner or commander
-					_cargoCompartments = getArray (configFile/"CfgVehicles"/typeOf _vehicle/"cargoCompartments");
+					_cargoCompartments = getArray (configOf _vehicle/"cargoCompartments");
 					if (count _cargoCompartments > 1) then {
 						// assume the vehicle setup is correct if there is more than one cargo compartment
-						_cargoIsCoDriver = getArray (configFile/"CfgVehicles"/typeOf _vehicle/"cargoIsCoDriver");
+						_cargoIsCoDriver = getArray (configOf _vehicle/"cargoIsCoDriver");
 						if (_cargoIndex < count _cargoIsCoDriver - 1) then {_return = true;};
 					} else {
 						// assume the vehicle setup is not correct if there is just one cargo compartment
-						_transportSoldier = getNumber (configFile/"CfgVehicles"/typeOf _vehicle/"transportSoldier");
+						_transportSoldier = getNumber (configOf _vehicle/"transportSoldier");
 						// assume that if a vehicle carries less than 5 passengers, they all sit with the driver
 						If (_transportSoldier < 5) then {_return = true;};
 					};

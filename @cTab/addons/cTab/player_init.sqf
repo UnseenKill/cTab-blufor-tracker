@@ -262,7 +262,7 @@ if (isNil "cTab_vehicleClass_has_FBCB2") then {
 _classNames = [];
 {
 	if (isClass (configfile >> "CfgVehicles" >> _x) && _classNames find _x == -1) then {
-		0 = _classNames pushBack _x;
+		_classNames pushBack _x;
 	};
 } count cTab_vehicleClass_has_FBCB2;
 cTab_vehicleClass_has_FBCB2 = [] + _classNames;
@@ -279,7 +279,7 @@ if (isNil "cTab_vehicleClass_has_TAD") then {
 _classNames = [];
 {
 	if (isClass (configfile >> "CfgVehicles" >> _x) && _classNames find _x == -1) then {
-		0 = _classNames pushBack _x;
+		_classNames pushBack _x;
 	};
 } count cTab_vehicleClass_has_TAD;
 cTab_vehicleClass_has_TAD = [] + _classNames;
@@ -296,7 +296,7 @@ if (isNil "cTab_helmetClass_has_HCam") then {
 _classNames = [];
 {
 	if (isClass (configfile >> "CfgWeapons" >> _x) && _classNames find _x == -1) then {
-		0 = _classNames pushBack _x;
+		_classNames pushBack _x;
 	};
 } count cTab_helmetClass_has_HCam;
 // iterate through all class names and add child classes, so we end up with a list of helmet classes that have the defined helmet classes as parents
@@ -305,7 +305,7 @@ _classNames = [];
 	{
 		_childClassName = configName _x;
 		if (_classNames find _childClassName == -1) then {
-			0 = _classNames pushBack configName _x;
+			_classNames pushBack configName _x;
 		};
 	} count _childClasses;
 } forEach _classNames;
@@ -389,12 +389,12 @@ cTab_fnc_onIfMainPressed = {
 	_vehicle = vehicle _player;
 	_interfaceName = call {
 		if ([_player,_vehicle,"TAD"] call cTab_fnc_unitInEnabledVehicleSeat) exitWith {
-			cTabPlayerVehicleIcon = getText (configFile/"CfgVehicles"/typeOf _vehicle/"Icon");
+			cTabPlayerVehicleIcon = getText (configOf _vehicle/"Icon");
 			"cTab_TAD_dsp"
 		};
 		if ([_player,["ItemAndroid"]] call cTab_fnc_checkGear) exitWith {"cTab_Android_dsp"};
 		if ([_player,["ItemMicroDAGR"]] call cTab_fnc_checkGear) exitWith {
-			cTabMicroDAGRmode = if ([_player,["ItemcTab"]] call cTab_fnc_checkGear) then {0} else {2};
+			cTabMicroDAGRmode = [2, 0] select ([_player,["ItemcTab"]] call cTab_fnc_checkGear);
 			"cTab_microDAGR_dsp"
 		};
 		if ([_player,_vehicle,"FBCB2"] call cTab_fnc_unitInEnabledVehicleSeat) exitWith {"cTab_FBCB2_dlg"};
@@ -449,13 +449,13 @@ cTab_fnc_onIfSecondaryPressed = {
 	_vehicle = vehicle _player;
 	_interfaceName = call {
 		if ([_player,_vehicle,"TAD"] call cTab_fnc_unitInEnabledVehicleSeat) exitWith {
-			cTabPlayerVehicleIcon = getText (configFile/"CfgVehicles"/typeOf _vehicle/"Icon");
+			cTabPlayerVehicleIcon = getText (configOf _vehicle/"Icon");
 			"cTab_TAD_dlg"
 		};
 		if ([_player,_vehicle,"FBCB2"] call cTab_fnc_unitInEnabledVehicleSeat) exitWith {"cTab_FBCB2_dlg"};
 		if ([_player,["ItemAndroid"]] call cTab_fnc_checkGear) exitWith {"cTab_Android_dlg"};
 		if ([_player,["ItemMicroDAGR"]] call cTab_fnc_checkGear) exitWith {
-			cTabMicroDAGRmode = if ([_player,["ItemcTab"]] call cTab_fnc_checkGear) then {0} else {2};
+			cTabMicroDAGRmode = [2, 0] select ([_player,["ItemcTab"]] call cTab_fnc_checkGear);
 			"cTab_microDAGR_dlg"
 		};
 		if ([_player,["ItemcTab"]] call cTab_fnc_checkGear) exitWith {"cTab_Tablet_dlg"};
@@ -510,11 +510,11 @@ cTab_fnc_onIfTertiaryPressed = {
 		if ([_player,["ItemcTab"]] call cTab_fnc_checkGear) exitWith {"cTab_Tablet_dlg"};
 		if ([_player,["ItemAndroid"]] call cTab_fnc_checkGear) exitWith {"cTab_Android_dlg"};
 		if ([_player,["ItemMicroDAGR"]] call cTab_fnc_checkGear) exitWith {
-			cTabMicroDAGRmode = if ([_player,["ItemcTab"]] call cTab_fnc_checkGear) then {0} else {2};
+			cTabMicroDAGRmode = [2, 0] select ([_player,["ItemcTab"]] call cTab_fnc_checkGear);
 			"cTab_microDAGR_dlg"
 		};
 		if ([_player,_vehicle,"TAD"] call cTab_fnc_unitInEnabledVehicleSeat) exitWith {
-			cTabPlayerVehicleIcon = getText (configFile/"CfgVehicles"/typeOf _vehicle/"Icon");
+			cTabPlayerVehicleIcon = getText (configOf _vehicle/"Icon");
 			"cTab_TAD_dlg"
 		};
 		if ([_player,_vehicle,"FBCB2"] call cTab_fnc_unitInEnabledVehicleSeat) exitWith {"cTab_FBCB2_dlg"};

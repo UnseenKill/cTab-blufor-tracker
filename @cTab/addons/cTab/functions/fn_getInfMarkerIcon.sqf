@@ -22,10 +22,10 @@ private "_unit";
 
 _unit = _this;
 
-if (getNumber(configFile >> "CfgVehicles" >> typeOf(_unit) >> "attendant") == 1) exitWith {
+if (getNumber(configOf _unit >> "attendant") == 1) exitWith {
 	"\A3\ui_f\data\map\vehicleicons\iconManMedic_ca.paa"
 };
-if (getNumber(configFile >> "CfgVehicles" >> typeOf(_unit) >> "engineer") == 1) exitWith {
+if (getNumber(configOf _unit >> "engineer") == 1) exitWith {
 	"\A3\ui_f\data\map\vehicleicons\iconManEngineer_ca.paa"
 };
 if (leader(_unit) == _unit) exitWith {

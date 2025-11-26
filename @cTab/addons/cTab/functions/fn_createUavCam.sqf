@@ -58,8 +58,8 @@ _uavCams = _this select 1;
 	};
 	if (_seatName != "") then {
 		// retrieve memory point names from vehicle config
-		_camPosMemPt = getText (configFile >> "CfgVehicles" >> typeOf _uav >> "uavCamera" + _seatName + "Pos");
-		_camDirMemPt = getText (configFile >> "CfgVehicles" >> typeOf _uav >> "uavCamera" + _seatName + "Dir");
+		_camPosMemPt = getText (configOf _uav >> "uavCamera" + _seatName + "Pos");
+		_camDirMemPt = getText (configOf _uav >> "uavCamera" + _seatName + "Dir");
 	};
 	// If memory points could be retrieved, create camera
 	if ((_camPosMemPt != "") && (_camDirMemPt != "")) then {
@@ -74,7 +74,7 @@ _uavCams = _this select 1;
 			};
 			_cam camSetFov 0.5; // set default zoom
 		};
-		0 = cTabUAVcams pushBack [_uav,_renderTarget,_cam,_camPosMemPt,_camDirMemPt];
+		cTabUAVcams pushBack [_uav,_renderTarget,_cam,_camPosMemPt,_camDirMemPt];
 	};
 } count _uavCams;
 
