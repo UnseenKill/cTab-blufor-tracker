@@ -147,7 +147,7 @@ class cTab_Android_dlg {
 			class Scrollbar {};
 			class controls
 			{
-				class msgListbox: cTab_RscListbox
+				class msgListbox: cTab_RscListBox
 				{
 					idc = IDC_CTAB_MSG_LIST;
 					style = LB_MULTI;
@@ -227,7 +227,7 @@ class cTab_Android_dlg {
 					w = pxToScreen_W(cTab_GUI_android_MESSAGE_COMPOSE_FRAME_W);
 					h = pxToScreen_H(cTab_GUI_android_MESSAGE_COMPOSE_FRAME_H);
 				};
-				class playerlistbox: cTab_RscListbox
+				class playerlistbox: cTab_RscListBox
 				{
 					idc = IDC_CTAB_MSG_RECIPIENTS;
 					style = LB_MULTI;

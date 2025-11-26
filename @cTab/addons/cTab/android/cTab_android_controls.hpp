@@ -221,7 +221,7 @@ class cTab_android_on_screen_battery: cTab_RscPicture
 	h = pxToScreen_H(cTab_GUI_android_OSD_ICON_STD_SIZE);
 	colorText[] = COLOR_WHITE;
 };
-class cTab_android_on_screen_time: cTab_RscText_android
+class cTab_android_on_screen_time: cTab_RscText_Android
 {
 	idc = IDC_CTAB_OSD_TIME;
 	style = ST_CENTER;
@@ -284,7 +284,7 @@ class cTab_android_on_screen_hookDir: cTab_android_on_screen_hookGrid
 	idc = IDC_CTAB_OSD_HOOK_DIR;
 	y = pxToScreen_Y(cTab_GUI_android_OSD_EDGE_B - cTab_GUI_android_OSD_MARGIN - cTab_GUI_android_OSD_ELEMENT_STD_H);
 };
-class cTab_android_loadingtxt: cTab_RscText_android
+class cTab_android_loadingtxt: cTab_RscText_Android
 {
 	idc = IDC_CTAB_LOADINGTXT;
 	style = ST_CENTER;
@@ -306,7 +306,7 @@ class cTab_android_windowsBG: cTab_RscPicture
 };
 
 // Define areas around the screen as interaction areas to allow screen movement
-class cTab_android_movingHandle_T: cTab_RscText_android
+class cTab_android_movingHandle_T: cTab_RscText_Android
 {
 	idc = 5;
 	moving = 1;

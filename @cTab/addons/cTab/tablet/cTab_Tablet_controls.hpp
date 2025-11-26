@@ -153,7 +153,7 @@ class cTab_RscText_Tablet: cTab_RscText
 	colorBackground[] = COLOR_TRANSPARENT;
 	shadow = 0;
 };
-class cTab_RscListbox_Tablet: cTab_RscListbox
+class cTab_RscListbox_Tablet: cTab_RscListBox
 {
 	sizeEx = pxToScreen_H(cTab_GUI_tablet_OSD_TEXT_STD_SIZE * 1.2);
 };
