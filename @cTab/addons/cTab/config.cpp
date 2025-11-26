@@ -21,8 +21,8 @@ class CfgPatches
 {
 	class PREFIX  // cTab
 		{
-			units[] = {Box_cTab_items};
-			weapons[] = {ItemcTab,ItemAndroid,ItemMicroDAGR,ItemcTabHCam};
+			units[] = {"Box_cTab_items"};
+			weapons[] = {"ItemcTab","ItemAndroid","ItemMicroDAGR","ItemcTabHCam"};
 			requiredVersion = REQUIRED_VERSION;
 			requiredAddons[] = {"CBA_MAIN"};
 			versionDesc = "cTab";
