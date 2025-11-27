@@ -22,9 +22,6 @@
 	[["greetings",["Hello!","Hi!"]],["rudewords",""]] = [[["greetings","Hello!"],["rudewords",""]],"greetings","Hi!"] call BIS_fnc_addToPairs;
 */
 
-#define SCALAR		(typeName 123)
-#define ARRAY		(typeName [])
-
 private ["_pairs","_key","_add","_copy","_index","_value","_tValue","_tAdd","_return"];
 
 _pairs	= [_this,0,[],[[]]] call bis_fnc_param;
@@ -79,34 +76,21 @@ if (_index == -1) then
 //key found, add the value to existing entry
 else
 {
-	_tValue = typeName _value;
-	_tAdd = typeName _add;
-
-	switch (true) do
-	{
-		case (_tValue == SCALAR && _tAdd == SCALAR):
-		{
+	switch true do {
+		case (_value isEqualType _add): {
 			_return = _value + _add;
 		};
-		case (_tValue == ARRAY && _tAdd == ARRAY):
-		{
-			_return = _value + _add;
-		};
-		case (_tValue == ARRAY):
-		{
+		case (_value isEqualType []): {
 			_return = _value + [_add];
 		};
-		case (_tAdd == ARRAY):
-		{
+		case (_add isEqualType []): {
 			_return = _add + [_value];
 		};
-
-		//none of the items are of array, so create one and store them there
-		default
-		{
+		default {
 			_return = _value + [_add];
 		};
 	};
+
 	_pairs set [_index, [_key, _return]];
 };
 
