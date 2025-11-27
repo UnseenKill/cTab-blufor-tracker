@@ -1,14 +1,20 @@
 #ifndef CTAB_TAD_DIALOG_HPP
 #define CTAB_TAD_DIALOG_HPP
+#undef GUI_GRID_X
 #define GUI_GRID_X	(safezoneX + (safezoneW - safezoneH * 0.8 * 3/4) / 2)
+#undef GUI_GRID_Y
 #define GUI_GRID_Y	(safezoneY + 0.1 * safezoneH)
+#undef GUI_GRID_W
 #define GUI_GRID_W	(safezoneH * 0.8 * 3/4)
+#undef GUI_GRID_H
 #define GUI_GRID_H	(safezoneH * 0.8)
 
+#undef cTab_TAD_DLGtoDSP_fctr
 #define cTab_TAD_DLGtoDSP_fctr (0.86 / GUI_GRID_H)
 
 #include <cTab_TAD_controls.hpp>
 
+#undef MENU_sizeEx
 #define MENU_sizeEx pxToScreen_H(cTab_GUI_TAD_OSD_TEXT_STD_SIZE)
 #include "\cTab\shared\cTab_markerMenu_macros.hpp"
 

@@ -8,17 +8,22 @@
 #ifndef CTAB_TABLET_DIALOG_HPP
 #define CTAB_TABLET_DIALOG_HPP
 //--- cTab
+#undef GUI_GRID_H
 #define GUI_GRID_H	(safezoneH * 1.2)
+#undef GUI_GRID_W
 #define GUI_GRID_W	(GUI_GRID_H * 3/4)
 // since the actual map position is not in the center, we correct for it by shifting it right
 // (GUI_GRID_PX_W - cTab_GUI_tablet_MAP_W) / 2 - cTab_GUI_tablet_MAP_X
 // is 96.5, that is the pixel amount we have to shift by, devided by GUI_GRID_PX_W
 // to make it a ratio that we can apply to GUI_GRID_W in order to get a screen value to shift by
+#undef GUI_GRID_X
 #define GUI_GRID_X	(safezoneX + (safezoneW - GUI_GRID_W) / 2 + (GUI_GRID_W * 96.5 / 2048))
+#undef GUI_GRID_Y
 #define GUI_GRID_Y	(safezoneY + (safezoneH - GUI_GRID_H) / 2)
 
 #include <\cTab\tablet\cTab_Tablet_controls.hpp>
 
+#undef MENU_sizeEx
 #define MENU_sizeEx pxToScreen_H(cTab_GUI_tablet_OSD_TEXT_STD_SIZE)
 #include "\cTab\shared\cTab_markerMenu_macros.hpp"
 

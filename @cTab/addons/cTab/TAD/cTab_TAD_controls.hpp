@@ -1,67 +1,108 @@
 #ifndef CTAB_TAD_CONTROLS_HPP
 #define CTAB_TAD_CONTROLS_HPP
 // Map position within background, pixel based
+#undef cTab_GUI_TAD_MAP_X
 #define cTab_GUI_TAD_MAP_X (359)
+#undef cTab_GUI_TAD_MAP_Y
 #define cTab_GUI_TAD_MAP_Y (371)
+#undef cTab_GUI_TAD_MAP_W
 #define cTab_GUI_TAD_MAP_W (1330)
+#undef cTab_GUI_TAD_MAP_H
 #define cTab_GUI_TAD_MAP_H (1345)
 
 // On-screen edge positions (left, right, top, bottom)
+#undef cTab_GUI_TAD_OSD_MARGIN
 #define cTab_GUI_TAD_OSD_MARGIN (24)
+#undef cTab_GUI_TAD_OSD_EDGE_L
 #define cTab_GUI_TAD_OSD_EDGE_L (cTab_GUI_TAD_OSD_MARGIN + cTab_GUI_TAD_MAP_X)
+#undef cTab_GUI_TAD_OSD_EDGE_R
 #define cTab_GUI_TAD_OSD_EDGE_R (-cTab_GUI_TAD_OSD_MARGIN + cTab_GUI_TAD_MAP_X + cTab_GUI_TAD_MAP_W)
+#undef cTab_GUI_TAD_OSD_EDGE_T
 #define cTab_GUI_TAD_OSD_EDGE_T (cTab_GUI_TAD_OSD_MARGIN + cTab_GUI_TAD_MAP_Y)
+#undef cTab_GUI_TAD_OSD_EDGE_B
 #define cTab_GUI_TAD_OSD_EDGE_B (-cTab_GUI_TAD_OSD_MARGIN + cTab_GUI_TAD_MAP_Y + cTab_GUI_TAD_MAP_H)
 
 // On-screen element base width and height
+#undef cTab_GUI_TAD_OSD_ELEMENT_STD_W
 #define cTab_GUI_TAD_OSD_ELEMENT_STD_W (26)
+#undef cTab_GUI_TAD_OSD_ELEMENT_STD_H
 #define cTab_GUI_TAD_OSD_ELEMENT_STD_H (53)
+#undef cTab_GUI_TAD_OSD_ELEMENT_MODE_W
 #define cTab_GUI_TAD_OSD_ELEMENT_MODE_W (38)
+#undef cTab_GUI_TAD_OSD_ELEMENT_MODE_H
 #define cTab_GUI_TAD_OSD_ELEMENT_MODE_H (82)
+#undef cTab_GUI_TAD_OSD_ELEMENT_ROLL_W
 #define cTab_GUI_TAD_OSD_ELEMENT_ROLL_W (146)
+#undef cTab_GUI_TAD_OSD_ELEMENT_ROLL_H
 #define cTab_GUI_TAD_OSD_ELEMENT_ROLL_H (146)
 
 // On-screen OSB element offsets horizontally from the edge
+#undef cTab_GUI_TAD_OSD_OSB_TEXT_OFFSET
 #define cTab_GUI_TAD_OSD_OSB_TEXT_OFFSET (36)
 
 // On-screen text sizes, hight in pixels
 // Standard text elements
+#undef cTab_GUI_TAD_OSD_TEXT_STD_SIZE
 #define cTab_GUI_TAD_OSD_TEXT_STD_SIZE (42)
 // Mode / scale element (top right corner)
+#undef cTab_GUI_TAD_OSD_TEXT_MODE_SIZE
 #define cTab_GUI_TAD_OSD_TEXT_MODE_SIZE (66)
 // Icon height
+#undef cTab_GUI_TAD_OSD_ICON_H
 #define cTab_GUI_TAD_OSD_ICON_H (32)
 
 // On-screen map centre cursor
+#undef cTab_GUI_TAD_CURSOR
 #define cTab_GUI_TAD_CURSOR (48)
 
 // SOI selection box, defining the # of pixels between map edge and box
+#undef cTab_GUI_TAD_SOI_MARGIN
 #define cTab_GUI_TAD_SOI_MARGIN (66)
 
 // On-screen OSB positions (where the line meets the screen), all values absolute pixels values
 // OSB01 to OSB05 along the top, values along the x-axis
+#undef cTab_GUI_TAD_OSD_OSB01_X
 #define cTab_GUI_TAD_OSD_OSB01_X (661)
+#undef cTab_GUI_TAD_OSD_OSB02_X
 #define cTab_GUI_TAD_OSD_OSB02_X (844)
+#undef cTab_GUI_TAD_OSD_OSB03_X
 #define cTab_GUI_TAD_OSD_OSB03_X (1023)
+#undef cTab_GUI_TAD_OSD_OSB04_X
 #define cTab_GUI_TAD_OSD_OSB04_X (1202)
+#undef cTab_GUI_TAD_OSD_OSB05_X
 #define cTab_GUI_TAD_OSD_OSB05_X (1384)
 // OSB06 to OSB10 along the right side, values along the y-axis
+#undef cTab_GUI_TAD_OSD_OSB06_Y
 #define cTab_GUI_TAD_OSD_OSB06_Y (647)
+#undef cTab_GUI_TAD_OSD_OSB07_Y
 #define cTab_GUI_TAD_OSD_OSB07_Y (836)
+#undef cTab_GUI_TAD_OSD_OSB08_Y
 #define cTab_GUI_TAD_OSD_OSB08_Y (1023)
+#undef cTab_GUI_TAD_OSD_OSB09_Y
 #define cTab_GUI_TAD_OSD_OSB09_Y (1209)
+#undef cTab_GUI_TAD_OSD_OSB10_Y
 #define cTab_GUI_TAD_OSD_OSB10_Y (1398)
 // OSB11 to OSB15 along the bottom, values along the x-axis
+#undef cTab_GUI_TAD_OSD_OSB11_X
 #define cTab_GUI_TAD_OSD_OSB11_X (cTab_GUI_TAD_OSD_OSB05_X)
+#undef cTab_GUI_TAD_OSD_OSB12_X
 #define cTab_GUI_TAD_OSD_OSB12_X (cTab_GUI_TAD_OSD_OSB04_X)
+#undef cTab_GUI_TAD_OSD_OSB13_X
 #define cTab_GUI_TAD_OSD_OSB13_X (cTab_GUI_TAD_OSD_OSB03_X)
+#undef cTab_GUI_TAD_OSD_OSB14_X
 #define cTab_GUI_TAD_OSD_OSB14_X (cTab_GUI_TAD_OSD_OSB02_X)
+#undef cTab_GUI_TAD_OSD_OSB15_X
 #define cTab_GUI_TAD_OSD_OSB15_X (cTab_GUI_TAD_OSD_OSB01_X)
 // OSB16 to OSB20 along the left, values along the y-axis
+#undef cTab_GUI_TAD_OSD_OSB16_Y
 #define cTab_GUI_TAD_OSD_OSB16_Y (cTab_GUI_TAD_OSD_OSB10_Y)
+#undef cTab_GUI_TAD_OSD_OSB17_Y
 #define cTab_GUI_TAD_OSD_OSB17_Y (cTab_GUI_TAD_OSD_OSB09_Y)
+#undef cTab_GUI_TAD_OSD_OSB18_Y
 #define cTab_GUI_TAD_OSD_OSB18_Y (cTab_GUI_TAD_OSD_OSB08_Y)
+#undef cTab_GUI_TAD_OSD_OSB19_Y
 #define cTab_GUI_TAD_OSD_OSB19_Y (cTab_GUI_TAD_OSD_OSB07_Y)
+#undef cTab_GUI_TAD_OSD_OSB20_Y
 #define cTab_GUI_TAD_OSD_OSB20_Y (cTab_GUI_TAD_OSD_OSB06_Y)
 
 class cTab_RscButton_TAD_OSB: cTab_RscButtonInv

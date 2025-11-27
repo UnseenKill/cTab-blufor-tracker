@@ -4,9 +4,13 @@
 // http://forums.bistudio.com/member.php?64032-Riouken
 // You may re-use any of this work as long as you provide credit back to me.
 
+#undef GUI_GRID_H
 #define GUI_GRID_H	(0.048)
+#undef GUI_GRID_W
 #define GUI_GRID_W	(GUI_GRID_H * 3/4)
+#undef GUI_GRID_X
 #define GUI_GRID_X	(safezoneX + safezoneW * (1 - 0.00675) - GUI_GRID_W)
+#undef GUI_GRID_Y
 #define GUI_GRID_Y	(safezoneY + safezoneH * 0.25)
 
 class cTab_Mail_ico_disp {

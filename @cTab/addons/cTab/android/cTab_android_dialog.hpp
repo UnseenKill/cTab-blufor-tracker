@@ -6,15 +6,21 @@
 
 #ifndef CTAB_ANDROID_DIALOG_HPP
 #define CTAB_ANDROID_DIALOG_HPP
+#undef GUI_GRID_W
 #define GUI_GRID_W	(safezoneW * 0.8)
+#undef GUI_GRID_H
 #define GUI_GRID_H	(GUI_GRID_W * 4/3)
+#undef GUI_GRID_X
 #define GUI_GRID_X	(safezoneX + (safezoneW - GUI_GRID_W) / 2)
+#undef GUI_GRID_Y
 #define GUI_GRID_Y	(safezoneY + (safezoneH - GUI_GRID_H) / 2)
 
+#undef cTab_android_DLGtoDSP_fctr
 #define cTab_android_DLGtoDSP_fctr (0.86 / GUI_GRID_H)
 
 #include <\cTab\android\cTab_android_controls.hpp>
 
+#undef MENU_sizeEx
 #define MENU_sizeEx pxToScreen_H(27)
 #include "\cTab\shared\cTab_markerMenu_macros.hpp"
 

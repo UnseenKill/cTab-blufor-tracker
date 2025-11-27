@@ -12,109 +12,193 @@
 ///////////////////////////////////////////////////////////////////////////
 
 // Control types
+#undef CT_STATIC
 #define CT_STATIC           0
+#undef CT_BUTTON
 #define CT_BUTTON           1
+#undef CT_EDIT
 #define CT_EDIT             2
+#undef CT_SLIDER
 #define CT_SLIDER           3
+#undef CT_COMBO
 #define CT_COMBO            4
+#undef CT_LISTBOX
 #define CT_LISTBOX          5
+#undef CT_TOOLBOX
 #define CT_TOOLBOX          6
+#undef CT_CHECKBOXES
 #define CT_CHECKBOXES       7
+#undef CT_PROGRESS
 #define CT_PROGRESS         8
+#undef CT_HTML
 #define CT_HTML             9
+#undef CT_STATIC_SKEW
 #define CT_STATIC_SKEW      10
+#undef CT_ACTIVETEXT
 #define CT_ACTIVETEXT       11
+#undef CT_TREE
 #define CT_TREE             12
+#undef CT_STRUCTURED_TEXT
 #define CT_STRUCTURED_TEXT  13
+#undef CT_CONTEXT_MENU
 #define CT_CONTEXT_MENU     14
+#undef CT_CONTROLS_GROUP
 #define CT_CONTROLS_GROUP   15
+#undef CT_SHORTCUTBUTTON
 #define CT_SHORTCUTBUTTON   16
+#undef CT_XKEYDESC
 #define CT_XKEYDESC         40
+#undef CT_XBUTTON
 #define CT_XBUTTON          41
+#undef CT_XLISTBOX
 #define CT_XLISTBOX         42
+#undef CT_XSLIDER
 #define CT_XSLIDER          43
+#undef CT_XCOMBO
 #define CT_XCOMBO           44
+#undef CT_ANIMATED_TEXTURE
 #define CT_ANIMATED_TEXTURE 45
+#undef CT_OBJECT
 #define CT_OBJECT           80
+#undef CT_OBJECT_ZOOM
 #define CT_OBJECT_ZOOM      81
+#undef CT_OBJECT_CONTAINER
 #define CT_OBJECT_CONTAINER 82
+#undef CT_OBJECT_CONT_ANIM
 #define CT_OBJECT_CONT_ANIM 83
+#undef CT_LINEBREAK
 #define CT_LINEBREAK        98
+#undef CT_USER
 #define CT_USER             99
+#undef CT_MAP
 #define CT_MAP              100
+#undef CT_MAP_MAIN
 #define CT_MAP_MAIN         101
+#undef CT_LISTNBOX
 #define CT_LISTNBOX         102
 
 // Static styles
+#undef ST_POS
 #define ST_POS            0x0F
+#undef ST_HPOS
 #define ST_HPOS           0x03
+#undef ST_VPOS
 #define ST_VPOS           0x0C
+#undef ST_LEFT
 #define ST_LEFT           0x00
+#undef ST_RIGHT
 #define ST_RIGHT          0x01
+#undef ST_CENTER
 #define ST_CENTER         0x02
+#undef ST_DOWN
 #define ST_DOWN           0x04
+#undef ST_UP
 #define ST_UP             0x08
+#undef ST_VCENTER
 #define ST_VCENTER        0x0C
 
+#undef ST_TYPE
 #define ST_TYPE           0xF0
+#undef ST_SINGLE
 #define ST_SINGLE         0x00
+#undef ST_MULTI
 #define ST_MULTI          0x10
+#undef ST_TITLE_BAR
 #define ST_TITLE_BAR      0x20
+#undef ST_PICTURE
 #define ST_PICTURE        0x30
+#undef ST_FRAME
 #define ST_FRAME          0x40
+#undef ST_BACKGROUND
 #define ST_BACKGROUND     0x50
+#undef ST_GROUP_BOX
 #define ST_GROUP_BOX      0x60
+#undef ST_GROUP_BOX2
 #define ST_GROUP_BOX2     0x70
+#undef ST_HUD_BACKGROUND
 #define ST_HUD_BACKGROUND 0x80
+#undef ST_TILE_PICTURE
 #define ST_TILE_PICTURE   0x90
+#undef ST_WITH_RECT
 #define ST_WITH_RECT      0xA0
+#undef ST_LINE
 #define ST_LINE           0xB0
 
+#undef ST_SHADOW
 #define ST_SHADOW         0x100
+#undef ST_NO_RECT
 #define ST_NO_RECT        0x200
+#undef ST_KEEP_ASPECT_RATIO
 #define ST_KEEP_ASPECT_RATIO  0x800
 
+#undef ST_TITLE
 #define ST_TITLE          ST_TITLE_BAR + ST_CENTER
 
 // Slider styles
+#undef SL_DIR
 #define SL_DIR            0x400
+#undef SL_VERT
 #define SL_VERT           0
+#undef SL_HORZ
 #define SL_HORZ           0x400
 
+#undef SL_TEXTURES
 #define SL_TEXTURES       0x10
 
 // progress bar
+#undef ST_VERTICAL
 #define ST_VERTICAL       0x01
+#undef ST_HORIZONTAL
 #define ST_HORIZONTAL     0
 
 // Listbox styles
+#undef LB_TEXTURES
 #define LB_TEXTURES       0x10
+#undef LB_MULTI
 #define LB_MULTI          0x20
 
 // Tree styles
+#undef TR_SHOWROOT
 #define TR_SHOWROOT       1
+#undef TR_AUTOCOLLAPSE
 #define TR_AUTOCOLLAPSE   2
 
 // MessageBox styles
+#undef MB_BUTTON_OK
 #define MB_BUTTON_OK      1
+#undef MB_BUTTON_CANCEL
 #define MB_BUTTON_CANCEL  2
+#undef MB_BUTTON_USER
 #define MB_BUTTON_USER    4
 
 // Fonts
+#undef GUI_FONT_NORMAL
 #define GUI_FONT_NORMAL			PuristaMedium
+#undef GUI_FONT_BOLD
 #define GUI_FONT_BOLD			PuristaSemibold
+#undef GUI_FONT_THIN
 #define GUI_FONT_THIN			PuristaLight
+#undef GUI_FONT_MONO
 #define GUI_FONT_MONO			EtelkaMonospacePro
+#undef GUI_FONT_NARROW
 #define GUI_FONT_NARROW			EtelkaNarrowMediumPro
+#undef GUI_FONT_CODE
 #define GUI_FONT_CODE			LucidaConsoleB
+#undef GUI_FONT_SYSTEM
 #define GUI_FONT_SYSTEM			TahomaB
 
 // Colors
+#undef COLOR_NEON_GREEN
 #define COLOR_NEON_GREEN {57/255,255/255,20/255,1}
+#undef COLOR_BLACK
 #define COLOR_BLACK {0,0,0,1}
+#undef COLOR_WHITE
 #define COLOR_WHITE {1,1,1,1}
+#undef COLOR_LIGHT_BLUE
 #define COLOR_LIGHT_BLUE {0.2,0.431,0.647,1}
+#undef COLOR_TRANSPARENT
 #define COLOR_TRANSPARENT {0,0,0,0}
+#undef COLOR_NAVYBLUE
 #define COLOR_NAVYBLUE {0,0,128/255,1}
 
 ///////////////////////////////////////////////////////////////////////////

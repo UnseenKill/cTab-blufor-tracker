@@ -1,81 +1,134 @@
 #ifndef CTAB_ANDROID_CONTROLS_HPP
 #define CTAB_ANDROID_CONTROLS_HPP
 // Map position within background, pixel based
+#undef cTab_GUI_android_MAP_X
 #define cTab_GUI_android_MAP_X (452)
+#undef cTab_GUI_android_MAP_Y
 #define cTab_GUI_android_MAP_Y (713)
+#undef cTab_GUI_android_MAP_W
 #define cTab_GUI_android_MAP_W (1067)
+#undef cTab_GUI_android_MAP_H
 #define cTab_GUI_android_MAP_H (622)
 
 // Height of header and footer OSD elements
+#undef cTab_GUI_android_OSD_HEADER_H
 #define cTab_GUI_android_OSD_HEADER_H (60)
+#undef cTab_GUI_android_OSD_FOOTER_H
 #define cTab_GUI_android_OSD_FOOTER_H (0)
 
 // Screen content (the stuff that changes, so map area - header and footer)
+#undef cTab_GUI_android_SCREEN_CONTENT_X
 #define cTab_GUI_android_SCREEN_CONTENT_X (cTab_GUI_android_MAP_X)
+#undef cTab_GUI_android_SCREEN_CONTENT_Y
 #define cTab_GUI_android_SCREEN_CONTENT_Y (cTab_GUI_android_MAP_Y + cTab_GUI_android_OSD_HEADER_H)
+#undef cTab_GUI_android_SCREEN_CONTENT_W
 #define cTab_GUI_android_SCREEN_CONTENT_W (cTab_GUI_android_MAP_W)
+#undef cTab_GUI_android_SCREEN_CONTENT_H
 #define cTab_GUI_android_SCREEN_CONTENT_H (cTab_GUI_android_MAP_H - cTab_GUI_android_OSD_HEADER_H - cTab_GUI_android_OSD_FOOTER_H)
 
 // Base macros to convert pixel space to screen space, but for groups (same size as map)
+#undef pxToGroup_X
 #define pxToGroup_X(PIXEL) (((PIXEL) - cTab_GUI_android_SCREEN_CONTENT_X) / GUI_GRID_PX_W * GUI_GRID_W)
+#undef pxToGroup_Y
 #define pxToGroup_Y(PIXEL) (((PIXEL) - cTab_GUI_android_SCREEN_CONTENT_Y) / GUI_GRID_PX_H * GUI_GRID_H)
 
 // Message element positions in pixels
+#undef cTab_GUI_android_MESSAGE_MARGIN_OUTER
 #define cTab_GUI_android_MESSAGE_MARGIN_OUTER (20)
+#undef cTab_GUI_android_MESSAGE_MARGIN_INNER
 #define cTab_GUI_android_MESSAGE_MARGIN_INNER (10)
 
+#undef cTab_GUI_android_MESSAGE_BUTTON_H
 #define cTab_GUI_android_MESSAGE_BUTTON_H (60)
 
+#undef cTab_GUI_android_MESSAGE_MESSAGETEXT_FRAME_X
 #define cTab_GUI_android_MESSAGE_MESSAGETEXT_FRAME_X (cTab_GUI_android_MAP_X + cTab_GUI_android_MESSAGE_MARGIN_OUTER)
+#undef cTab_GUI_android_MESSAGE_MESSAGETEXT_FRAME_Y
 #define cTab_GUI_android_MESSAGE_MESSAGETEXT_FRAME_Y (cTab_GUI_android_MAP_Y + cTab_GUI_android_OSD_HEADER_H + cTab_GUI_android_MESSAGE_MARGIN_INNER)
+#undef cTab_GUI_android_MESSAGE_MESSAGETEXT_FRAME_W
 #define cTab_GUI_android_MESSAGE_MESSAGETEXT_FRAME_W (cTab_GUI_android_MAP_W - cTab_GUI_android_MESSAGE_MARGIN_OUTER * 2)
+#undef cTab_GUI_android_MESSAGE_MESSAGETEXT_FRAME_H
 #define cTab_GUI_android_MESSAGE_MESSAGETEXT_FRAME_H (cTab_GUI_android_MAP_H - cTab_GUI_android_OSD_HEADER_H - cTab_GUI_android_MESSAGE_MARGIN_INNER * 2)
 
+#undef cTab_GUI_android_MESSAGE_MESSAGELIST_X
 #define cTab_GUI_android_MESSAGE_MESSAGELIST_X (cTab_GUI_android_MESSAGE_MESSAGETEXT_FRAME_X + cTab_GUI_android_MESSAGE_MARGIN_INNER)
+#undef cTab_GUI_android_MESSAGE_MESSAGELIST_Y
 #define cTab_GUI_android_MESSAGE_MESSAGELIST_Y (cTab_GUI_android_MESSAGE_MESSAGETEXT_FRAME_Y + cTab_GUI_android_MESSAGE_MARGIN_OUTER)
+#undef cTab_GUI_android_MESSAGE_MESSAGELIST_W
 #define cTab_GUI_android_MESSAGE_MESSAGELIST_W ((cTab_GUI_android_MESSAGE_MESSAGETEXT_FRAME_W - cTab_GUI_android_MESSAGE_MARGIN_INNER * 3) / 3)
+#undef cTab_GUI_android_MESSAGE_MESSAGELIST_H
 #define cTab_GUI_android_MESSAGE_MESSAGELIST_H (cTab_GUI_android_MESSAGE_MESSAGETEXT_FRAME_H - cTab_GUI_android_MESSAGE_MARGIN_INNER * 3 - cTab_GUI_android_MESSAGE_MARGIN_OUTER - cTab_GUI_android_MESSAGE_BUTTON_H * 2)
 
+#undef cTab_GUI_android_MESSAGE_MESSAGETEXT_X
 #define cTab_GUI_android_MESSAGE_MESSAGETEXT_X (cTab_GUI_android_MESSAGE_MESSAGELIST_X + cTab_GUI_android_MESSAGE_MESSAGELIST_W + cTab_GUI_android_MESSAGE_MARGIN_INNER)
+#undef cTab_GUI_android_MESSAGE_MESSAGETEXT_Y
 #define cTab_GUI_android_MESSAGE_MESSAGETEXT_Y (cTab_GUI_android_MESSAGE_MESSAGELIST_Y)
+#undef cTab_GUI_android_MESSAGE_MESSAGETEXT_W
 #define cTab_GUI_android_MESSAGE_MESSAGETEXT_W (cTab_GUI_android_MESSAGE_MESSAGELIST_W * 2)
+#undef cTab_GUI_android_MESSAGE_MESSAGETEXT_H
 #define cTab_GUI_android_MESSAGE_MESSAGETEXT_H (cTab_GUI_android_MESSAGE_MESSAGETEXT_FRAME_H - cTab_GUI_android_MESSAGE_MARGIN_OUTER -cTab_GUI_android_MESSAGE_MARGIN_INNER)
 
+#undef cTab_GUI_android_MESSAGE_COMPOSE_FRAME_X
 #define cTab_GUI_android_MESSAGE_COMPOSE_FRAME_X (cTab_GUI_android_MESSAGE_MESSAGETEXT_FRAME_X)
+#undef cTab_GUI_android_MESSAGE_COMPOSE_FRAME_Y
 #define cTab_GUI_android_MESSAGE_COMPOSE_FRAME_Y (cTab_GUI_android_MESSAGE_MESSAGETEXT_FRAME_Y)
+#undef cTab_GUI_android_MESSAGE_COMPOSE_FRAME_W
 #define cTab_GUI_android_MESSAGE_COMPOSE_FRAME_W (cTab_GUI_android_MESSAGE_MESSAGETEXT_FRAME_W)
+#undef cTab_GUI_android_MESSAGE_COMPOSE_FRAME_H
 #define cTab_GUI_android_MESSAGE_COMPOSE_FRAME_H (cTab_GUI_android_MESSAGE_MESSAGETEXT_FRAME_H)
 
+#undef cTab_GUI_android_MESSAGE_PLAYERLIST_X
 #define cTab_GUI_android_MESSAGE_PLAYERLIST_X (cTab_GUI_android_MESSAGE_MESSAGELIST_X)
+#undef cTab_GUI_android_MESSAGE_PLAYERLIST_Y
 #define cTab_GUI_android_MESSAGE_PLAYERLIST_Y (cTab_GUI_android_MESSAGE_COMPOSE_FRAME_Y + cTab_GUI_android_MESSAGE_MARGIN_OUTER)
+#undef cTab_GUI_android_MESSAGE_PLAYERLIST_W
 #define cTab_GUI_android_MESSAGE_PLAYERLIST_W (cTab_GUI_android_MESSAGE_MESSAGELIST_W)
+#undef cTab_GUI_android_MESSAGE_PLAYERLIST_H
 #define cTab_GUI_android_MESSAGE_PLAYERLIST_H (cTab_GUI_android_MESSAGE_MESSAGELIST_H)
 
+#undef cTab_GUI_android_MESSAGE_COMPOSE_TEXT_X
 #define cTab_GUI_android_MESSAGE_COMPOSE_TEXT_X (cTab_GUI_android_MESSAGE_MESSAGETEXT_X)
+#undef cTab_GUI_android_MESSAGE_COMPOSE_TEXT_Y
 #define cTab_GUI_android_MESSAGE_COMPOSE_TEXT_Y (cTab_GUI_android_MESSAGE_PLAYERLIST_Y)
+#undef cTab_GUI_android_MESSAGE_COMPOSE_TEXT_W
 #define cTab_GUI_android_MESSAGE_COMPOSE_TEXT_W (cTab_GUI_android_MESSAGE_MESSAGETEXT_W)
+#undef cTab_GUI_android_MESSAGE_COMPOSE_TEXT_H
 #define cTab_GUI_android_MESSAGE_COMPOSE_TEXT_H (cTab_GUI_android_MESSAGE_MESSAGETEXT_H)
 
+#undef cTab_GUI_android_MESSAGE_BUTTON_W
 #define cTab_GUI_android_MESSAGE_BUTTON_W (cTab_GUI_android_MESSAGE_MESSAGELIST_W)
 
+#undef cTab_GUI_android_MESSAGE_BUTTON_SEND_X
 #define cTab_GUI_android_MESSAGE_BUTTON_SEND_X (cTab_GUI_android_MESSAGE_COMPOSE_FRAME_X + cTab_GUI_android_MESSAGE_MARGIN_INNER)
+#undef cTab_GUI_android_MESSAGE_BUTTON_SEND_Y
 #define cTab_GUI_android_MESSAGE_BUTTON_SEND_Y (cTab_GUI_android_MESSAGE_PLAYERLIST_Y + cTab_GUI_android_MESSAGE_PLAYERLIST_H + cTab_GUI_android_MESSAGE_MARGIN_INNER)
 
+#undef cTab_GUI_android_MESSAGE_BUTTON_DELETE_X
 #define cTab_GUI_android_MESSAGE_BUTTON_DELETE_X (cTab_GUI_android_MESSAGE_BUTTON_SEND_X)
+#undef cTab_GUI_android_MESSAGE_BUTTON_DELETE_Y
 #define cTab_GUI_android_MESSAGE_BUTTON_DELETE_Y (cTab_GUI_android_MESSAGE_BUTTON_SEND_Y)
 
+#undef cTab_GUI_android_MESSAGE_BUTTON_MODE_X
 #define cTab_GUI_android_MESSAGE_BUTTON_MODE_X (cTab_GUI_android_MESSAGE_BUTTON_SEND_X)
+#undef cTab_GUI_android_MESSAGE_BUTTON_MODE_Y
 #define cTab_GUI_android_MESSAGE_BUTTON_MODE_Y (cTab_GUI_android_MESSAGE_BUTTON_SEND_Y + cTab_GUI_android_MESSAGE_MARGIN_INNER + cTab_GUI_android_MESSAGE_BUTTON_H)
 
 // On-screen edge positions (left, right, top, bottom)
+#undef cTab_GUI_android_OSD_MARGIN
 #define cTab_GUI_android_OSD_MARGIN (20)
+#undef cTab_GUI_android_OSD_EDGE_L
 #define cTab_GUI_android_OSD_EDGE_L (cTab_GUI_android_OSD_MARGIN + cTab_GUI_android_MAP_X)
+#undef cTab_GUI_android_OSD_EDGE_R
 #define cTab_GUI_android_OSD_EDGE_R (-cTab_GUI_android_OSD_MARGIN + cTab_GUI_android_MAP_X + cTab_GUI_android_MAP_W)
+#undef cTab_GUI_android_OSD_EDGE_T
 #define cTab_GUI_android_OSD_EDGE_T (cTab_GUI_android_OSD_MARGIN + cTab_GUI_android_MAP_Y)
+#undef cTab_GUI_android_OSD_EDGE_B
 #define cTab_GUI_android_OSD_EDGE_B (-cTab_GUI_android_OSD_FOOTER_H + cTab_GUI_android_MAP_Y + cTab_GUI_android_MAP_H)
 
 // On-screen element base width and height
+#undef cTab_GUI_android_OSD_ELEMENT_STD_W
 #define cTab_GUI_android_OSD_ELEMENT_STD_W ((cTab_GUI_android_MAP_W - cTab_GUI_android_OSD_MARGIN * 6) / 5)
+#undef cTab_GUI_android_OSD_ELEMENT_STD_H
 #define cTab_GUI_android_OSD_ELEMENT_STD_H (cTab_GUI_android_OSD_HEADER_H - cTab_GUI_android_OSD_MARGIN)
 
 // On-screen element X-coord for left, center and right elements
@@ -83,23 +136,35 @@
 
 // On-screen text sizes, hight in pixels
 // Standard text elements
+#undef cTab_GUI_android_OSD_TEXT_STD_SIZE
 #define cTab_GUI_android_OSD_TEXT_STD_SIZE (38)
+#undef cTab_GUI_android_OSD_ICON_STD_SIZE
 #define cTab_GUI_android_OSD_ICON_STD_SIZE (42)
 
 // On-screen map centre cursor
+#undef cTab_GUI_android_CURSOR
 #define cTab_GUI_android_CURSOR (48)
 
 // On-screen menu frame
+#undef cTab_GUI_android_OSD_MENU_W
 #define cTab_GUI_android_OSD_MENU_W (cTab_GUI_android_SCREEN_CONTENT_W / 4)
+#undef cTab_GUI_android_OSD_MENU_H
 #define cTab_GUI_android_OSD_MENU_H (cTab_GUI_android_SCREEN_CONTENT_H)
+#undef cTab_GUI_android_OSD_MENU_X
 #define cTab_GUI_android_OSD_MENU_X (cTab_GUI_android_SCREEN_CONTENT_X + cTab_GUI_android_SCREEN_CONTENT_W - cTab_GUI_android_OSD_MENU_W)
+#undef cTab_GUI_android_OSD_MENU_Y
 #define cTab_GUI_android_OSD_MENU_Y (cTab_GUI_android_SCREEN_CONTENT_Y)
 
 // On-screen menu elelements
+#undef cTab_GUI_android_OSD_MENU_MARGIN_W
 #define cTab_GUI_android_OSD_MENU_MARGIN_W (cTab_GUI_android_OSD_MENU_W * 0.05)
+#undef cTab_GUI_android_OSD_MENU_MARGIN_H
 #define cTab_GUI_android_OSD_MENU_MARGIN_H (cTab_GUI_android_OSD_MENU_H * 0.05)
+#undef cTab_GUI_android_OSD_MENU_ELEMENT_X
 #define cTab_GUI_android_OSD_MENU_ELEMENT_X (cTab_GUI_android_OSD_MENU_X + cTab_GUI_android_OSD_MENU_MARGIN_W)
+#undef cTab_GUI_android_OSD_MENU_ELEMENT_W
 #define cTab_GUI_android_OSD_MENU_ELEMENT_W (cTab_GUI_android_OSD_MENU_W - (cTab_GUI_android_OSD_MENU_MARGIN_W * 2))
+#undef cTab_GUI_android_OSD_MENU_ELEMENT_H
 #define cTab_GUI_android_OSD_MENU_ELEMENT_H ((cTab_GUI_android_OSD_MENU_H - cTab_GUI_android_OSD_MENU_MARGIN_H * 8) / 7)
 #define cTab_GUI_android_OSD_MENU_ELEMENT_Y(ITEM) (cTab_GUI_android_OSD_MENU_Y + cTab_GUI_android_OSD_MENU_MARGIN_H + (cTab_GUI_android_OSD_MENU_ELEMENT_H + cTab_GUI_android_OSD_MENU_MARGIN_H) * (ITEM - 1))
 

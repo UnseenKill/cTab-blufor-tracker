@@ -1,17 +1,26 @@
 #ifndef CTAB_MICRODAGR_DIALOG_HPP
 #define CTAB_MICRODAGR_DIALOG_HPP
+#undef GUI_GRID_X
 #define GUI_GRID_X	(safezoneX + (safezoneW - safezoneH * 0.8 * 3/4) / 2)
+#undef GUI_GRID_Y
 #define GUI_GRID_Y	(safezoneY + 0.1 * safezoneH)
+#undef GUI_GRID_W
 #define GUI_GRID_W	(safezoneH * 0.8 * 3/4)
+#undef GUI_GRID_H
 #define GUI_GRID_H	(safezoneH * 0.8)
 
+#undef cTab_microDAGR_DLGtoDSP_fctr
 #define cTab_microDAGR_DLGtoDSP_fctr (0.86 / GUI_GRID_H)
 
 #include <cTab_microDAGR_controls.hpp>
 
+#undef MENU_GRID_X
 #define MENU_GRID_X	(0)
+#undef MENU_GRID_Y
 #define MENU_GRID_Y	(0)
+#undef MENU_GRID_W
 #define MENU_GRID_W	(0.025)
+#undef MENU_GRID_H
 #define MENU_GRID_H	(0.04)
 
 class cTab_microDAGR_dlg

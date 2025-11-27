@@ -1,43 +1,66 @@
 #ifndef CTAB_MICRODAGR_CONTROLS_HPP
 #define CTAB_MICRODAGR_CONTROLS_HPP
 // Map position within background, pixel based
+#undef cTab_GUI_microDAGR_MAP_X
 #define cTab_GUI_microDAGR_MAP_X (573)
+#undef cTab_GUI_microDAGR_MAP_Y
 #define cTab_GUI_microDAGR_MAP_Y (317)
+#undef cTab_GUI_microDAGR_MAP_W
 #define cTab_GUI_microDAGR_MAP_W (942)
+#undef cTab_GUI_microDAGR_MAP_H
 #define cTab_GUI_microDAGR_MAP_H (1296)
 
 // Height of header and footer OSD elements
+#undef cTab_GUI_microDAGR_OSD_HEADER_H
 #define cTab_GUI_microDAGR_OSD_HEADER_H (94)
+#undef cTab_GUI_microDAGR_OSD_FOOTER_H
 #define cTab_GUI_microDAGR_OSD_FOOTER_H (cTab_GUI_microDAGR_OSD_HEADER_H)
 
 // Screen content (the stuff that changes, so map area - header and footer)
+#undef cTab_GUI_microDAGR_SCREEN_CONTENT_X
 #define cTab_GUI_microDAGR_SCREEN_CONTENT_X (cTab_GUI_microDAGR_MAP_X)
+#undef cTab_GUI_microDAGR_SCREEN_CONTENT_Y
 #define cTab_GUI_microDAGR_SCREEN_CONTENT_Y (cTab_GUI_microDAGR_MAP_Y + cTab_GUI_microDAGR_OSD_HEADER_H)
+#undef cTab_GUI_microDAGR_SCREEN_CONTENT_W
 #define cTab_GUI_microDAGR_SCREEN_CONTENT_W (cTab_GUI_microDAGR_MAP_W)
+#undef cTab_GUI_microDAGR_SCREEN_CONTENT_H
 #define cTab_GUI_microDAGR_SCREEN_CONTENT_H (cTab_GUI_microDAGR_MAP_H - cTab_GUI_microDAGR_OSD_HEADER_H - cTab_GUI_microDAGR_OSD_FOOTER_H)
 
 // On-screen edge positions (left, right, top, bottom)
+#undef cTab_GUI_microDAGR_OSD_MARGIN
 #define cTab_GUI_microDAGR_OSD_MARGIN (24)
+#undef cTab_GUI_microDAGR_OSD_EDGE_L
 #define cTab_GUI_microDAGR_OSD_EDGE_L (cTab_GUI_microDAGR_OSD_MARGIN + cTab_GUI_microDAGR_MAP_X)
+#undef cTab_GUI_microDAGR_OSD_EDGE_R
 #define cTab_GUI_microDAGR_OSD_EDGE_R (-cTab_GUI_microDAGR_OSD_MARGIN + cTab_GUI_microDAGR_MAP_X + cTab_GUI_microDAGR_MAP_W)
+#undef cTab_GUI_microDAGR_OSD_EDGE_T
 #define cTab_GUI_microDAGR_OSD_EDGE_T (cTab_GUI_microDAGR_OSD_MARGIN + cTab_GUI_microDAGR_MAP_Y)
+#undef cTab_GUI_microDAGR_OSD_EDGE_B
 #define cTab_GUI_microDAGR_OSD_EDGE_B (-cTab_GUI_microDAGR_OSD_FOOTER_H + cTab_GUI_microDAGR_MAP_Y + cTab_GUI_microDAGR_MAP_H)
 
 // On-screen element base width and height
+#undef cTab_GUI_microDAGR_OSD_ELEMENT_STD_W
 #define cTab_GUI_microDAGR_OSD_ELEMENT_STD_W ((cTab_GUI_microDAGR_MAP_W - cTab_GUI_microDAGR_OSD_MARGIN * 4) / 3)
+#undef cTab_GUI_microDAGR_OSD_ELEMENT_STD_H
 #define cTab_GUI_microDAGR_OSD_ELEMENT_STD_H (cTab_GUI_microDAGR_OSD_HEADER_H - cTab_GUI_microDAGR_OSD_MARGIN)
 
 // On-screen element X-coord for left, center and right elements
+#undef cTab_GUI_microDAGR_OSD_LEFT_X
 #define cTab_GUI_microDAGR_OSD_LEFT_X (cTab_GUI_microDAGR_OSD_EDGE_L)
+#undef cTab_GUI_microDAGR_OSD_CENTER_X
 #define cTab_GUI_microDAGR_OSD_CENTER_X (cTab_GUI_microDAGR_OSD_EDGE_L + cTab_GUI_microDAGR_OSD_MARGIN + cTab_GUI_microDAGR_OSD_ELEMENT_STD_W)
+#undef cTab_GUI_microDAGR_OSD_RIGHT_X
 #define cTab_GUI_microDAGR_OSD_RIGHT_X (cTab_GUI_microDAGR_OSD_EDGE_R - cTab_GUI_microDAGR_OSD_ELEMENT_STD_W)
 
 // On-screen text sizes, hight in pixels
 // Standard text elements
+#undef cTab_GUI_microDAGR_OSD_TEXT_STD_SIZE
 #define cTab_GUI_microDAGR_OSD_TEXT_STD_SIZE (60)
+#undef cTab_GUI_microDAGR_OSD_ICON_STD_SIZE
 #define cTab_GUI_microDAGR_OSD_ICON_STD_SIZE (50)
 
 // On-screen map centre cursor
+#undef cTab_GUI_microDAGR_CURSOR
 #define cTab_GUI_microDAGR_CURSOR (38)
 
 class cTab_microDAGR_header: cTab_RscPicture

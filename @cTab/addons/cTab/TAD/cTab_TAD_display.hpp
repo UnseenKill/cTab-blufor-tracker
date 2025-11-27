@@ -1,15 +1,24 @@
 #ifndef CTAB_TAD_DISPLAY_HPP
 #define CTAB_TAD_DISPLAY_HPP
+#undef GUI_MARGIN_X
 #define GUI_MARGIN_X	(0.05)
+#undef GUI_MARGIN_Y
 #define GUI_MARGIN_Y	(0.2)
+#undef GUI_TAD_W
 #define GUI_TAD_W	(0.86)
+#undef GUI_TAD_H
 #define GUI_TAD_H	(0.86)
 
+#undef cTab_TAD_DLGtoDSP_fctr
 #define cTab_TAD_DLGtoDSP_fctr (1)
 
+#undef GUI_GRID_X
 #define GUI_GRID_X	(safeZoneX + GUI_MARGIN_X * 3/4)
+#undef GUI_GRID_Y
 #define GUI_GRID_Y	(safeZoneY + safeZoneH - GUI_TAD_H - GUI_MARGIN_Y)
+#undef GUI_GRID_W
 #define GUI_GRID_W	(GUI_TAD_W * 3/4)
+#undef GUI_GRID_H
 #define GUI_GRID_H	(GUI_TAD_H)
 
 #include <cTab_TAD_controls.hpp>

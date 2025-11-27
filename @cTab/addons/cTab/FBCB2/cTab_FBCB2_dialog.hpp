@@ -1,12 +1,17 @@
 #ifndef CTAB_FBCB2_DIALOG_HPP
 #define CTAB_FBCB2_DIALOG_HPP
+#undef GUI_GRID_W
 #define GUI_GRID_W	(safezoneW)
+#undef GUI_GRID_H
 #define GUI_GRID_H	(GUI_GRID_W * 4/3)
+#undef GUI_GRID_X
 #define GUI_GRID_X	(safezoneX + (safezoneW - GUI_GRID_W) / 2)
+#undef GUI_GRID_Y
 #define GUI_GRID_Y	(safezoneY + (safezoneH - GUI_GRID_H) / 2)
 
 #include <\cTab\FBCB2\cTab_FBCB2_controls.hpp>
 
+#undef MENU_sizeEx
 #define MENU_sizeEx pxToScreen_H(cTab_GUI_FBCB2_OSD_TEXT_STD_SIZE)
 #include "\cTab\shared\cTab_markerMenu_macros.hpp"
 

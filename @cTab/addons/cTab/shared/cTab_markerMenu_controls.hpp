@@ -1,9 +1,11 @@
 class MainSubmenu: cTab_RscControlsGroup
 {
 	#ifndef cTab_IS_TABLET
-		#define cTab_MENU_MAX_ELEMENTS 4
+		#undef cTab_MENU_MAX_ELEMENTS
+#define cTab_MENU_MAX_ELEMENTS 4
 	#else
-		#define cTab_MENU_MAX_ELEMENTS 5
+		#undef cTab_MENU_MAX_ELEMENTS
+#define cTab_MENU_MAX_ELEMENTS 5
 	#endif
 	idc = 3300;
 	x = QUOTE(MENU_X);
@@ -83,7 +85,8 @@ class MainSubmenu: cTab_RscControlsGroup
 
 class EnemySub1: cTab_RscControlsGroup
 {
-	#define cTab_MENU_MAX_ELEMENTS 8
+	#undef cTab_MENU_MAX_ELEMENTS
+#define cTab_MENU_MAX_ELEMENTS 8
 	idc = 3301;
 	x = QUOTE(MENU_X);
 	y = QUOTE(MENU_Y);
@@ -195,7 +198,8 @@ class EnemySub1: cTab_RscControlsGroup
 
 class EnemySub2: cTab_RscControlsGroup
 {
-	#define cTab_MENU_MAX_ELEMENTS 6
+	#undef cTab_MENU_MAX_ELEMENTS
+#define cTab_MENU_MAX_ELEMENTS 6
 	idc = 3303;
 	x = QUOTE(MENU_X);
 	y = QUOTE(MENU_Y);
@@ -282,7 +286,8 @@ class EnemySub2: cTab_RscControlsGroup
 
 class EnemySub3: cTab_RscControlsGroup
 {
-	#define cTab_MENU_MAX_ELEMENTS 10
+	#undef cTab_MENU_MAX_ELEMENTS
+#define cTab_MENU_MAX_ELEMENTS 10
 	idc = 3304;
 	x = QUOTE(MENU_X);
 	y = QUOTE(MENU_Y);
@@ -412,7 +417,8 @@ class EnemySub3: cTab_RscControlsGroup
 
 class EnemySub4: cTab_RscControlsGroup
 {
-	#define cTab_MENU_MAX_ELEMENTS 8
+	#undef cTab_MENU_MAX_ELEMENTS
+#define cTab_MENU_MAX_ELEMENTS 8
 	idc = 3307;
 	x = QUOTE(MENU_X);
 	y = QUOTE(MENU_Y);
@@ -521,7 +527,8 @@ class EnemySub4: cTab_RscControlsGroup
 
 class CasulSub1: cTab_RscControlsGroup
 {
-	#define cTab_MENU_MAX_ELEMENTS 5
+	#undef cTab_MENU_MAX_ELEMENTS
+#define cTab_MENU_MAX_ELEMENTS 5
 	idc = 3305;
 	x = QUOTE(MENU_X);
 	y = QUOTE(MENU_Y);
@@ -601,7 +608,8 @@ class CasulSub1: cTab_RscControlsGroup
 
 class GenSub1: cTab_RscControlsGroup
 {
-	#define cTab_MENU_MAX_ELEMENTS 3
+	#undef cTab_MENU_MAX_ELEMENTS
+#define cTab_MENU_MAX_ELEMENTS 3
 	idc = 3306;
 	x = QUOTE(MENU_X);
 	y = QUOTE(MENU_Y);
